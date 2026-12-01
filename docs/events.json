@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-01",
+  "updated_at": "2026-12-02",
   "title": "北九州おでかけ情報まとめ",
-  "count": 221,
+  "count": 231,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -145,6 +145,19 @@
       "family_friendly": true,
       "summary": "5歳以上対象の1泊2日スキー教室",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/sports.html"
+    },
+    {
+      "title": "町田そのこ文化講演会(奥田知志氏との対談)",
+      "venue": "希望のまち",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "作家町田そのこ氏の講演と対談、申込制",
+      "source_url": "https://kitaq.media/146966/"
     },
     {
       "title": "北九州国際映画祭",
@@ -459,6 +472,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
     },
     {
+      "title": "焼肉ウエスト門司店 リニューアルオープン",
+      "venue": "焼肉ウエスト門司店",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-20",
+      "date_note": "11月20日リニューアルオープン",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "サラダ&デザートバー登場の焼肉店リニューアル",
+      "source_url": "https://kitaq.media/146864/"
+    },
+    {
       "title": "エコタウンセンター ウィンターフェスティバル",
       "venue": "エコタウンセンター",
       "area": "若松区",
@@ -561,19 +587,6 @@
       "family_friendly": true,
       "summary": "ピン倒しゲームのモルック大会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/ward/kokurakita.html"
-    },
-    {
-      "title": "古布で作る干支飾り",
-      "venue": "楠橋地域交流センター",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": null,
-      "summary": "干支(ひつじ)の飾り作り体験",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/ward/yahatanishi.html"
     },
     {
       "title": "#WEST LIGHT STORY デジタルスタンプラリー",
@@ -846,19 +859,6 @@
       "date_confidence": "exact",
       "family_friendly": false,
       "summary": "岸田劉生の画業をたどる特別展",
-      "source_url": "https://artne.jp/event"
-    },
-    {
-      "title": "宮崎県立美術館コレクション企画 イタリア現代彫刻展",
-      "venue": "宮崎県立美術館",
-      "area": "宮崎市",
-      "schedule_type": "dated",
-      "start_date": "2026-10-31",
-      "end_date": "2026-12-23",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "イタリア現代彫刻の企画展",
       "source_url": "https://artne.jp/event"
     },
     {
@@ -1733,17 +1733,17 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html"
     },
     {
-      "title": "R8年度舞台表現者育成事業 キタゲキスクール2026",
-      "venue": "リバーウォーク北九州",
+      "title": "北九州オープントップバス クリスマスプレゼント企画",
+      "venue": "北九州オープントップバス",
       "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-25",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "舞台表現者を育成する事業プログラム",
-      "source_url": "https://riverwalk.co.jp/event/"
+      "family_friendly": true,
+      "summary": "小学生以下乗車無料のXmas企画",
+      "source_url": "https://kitaq.media/146979/"
     },
     {
       "title": "黒崎ひびしんうたごえホール",
@@ -1821,7 +1821,7 @@
       "date_confidence": "estimated",
       "family_friendly": true,
       "summary": "動物と触れ合えるカフェの2号店",
-      "source_url": "https://kitaq.media/146064/"
+      "source_url": "https://kitaq.media/146979/"
     },
     {
       "title": "トヨタヴェルブリッツ対栃木ホンダヒート(ジャパンラグビーリーグワン2026-27)",
@@ -2068,7 +2068,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "Rodyとの記念撮影グリーティング",
-      "source_url": "https://kitaq.media/146049/"
+      "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
       "title": "チャチャタウン小倉 Rody装飾イベント",
@@ -2172,19 +2172,6 @@
       "date_confidence": "exact",
       "family_friendly": false,
       "summary": "ハーレーダビッドソンのライフスタイル展示",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
-      "title": "〈ムー・ジュ ムナカタ〉中村美咲子 着楽展",
-      "venue": "小倉井筒屋 本館6階イベントスペース ツクリテ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "中村美咲子氏による着物の作品展",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
@@ -2734,19 +2721,6 @@
       "source_url": "https://kitaq.media/146858/"
     },
     {
-      "title": "河渡祭(かわたりさい)",
-      "venue": "長門一宮住吉神社",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "大釜で炊いた餅粥がふるまわれる例祭",
-      "source_url": "https://shimonoseki.goguynet.jp/2026/11/28/kawatari-festival/"
-    },
-    {
       "title": "北九州市消防音楽隊「水曜コンサート」",
       "venue": "リバーウォーク北九州",
       "area": "小倉北区",
@@ -2771,19 +2745,6 @@
       "family_friendly": true,
       "summary": "子ども向け読み聞かせ(クリスマステーマ)",
       "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
-      "title": "中村美咲子 着楽展",
-      "venue": "小倉井筒屋 本館6階 イベントスペース ツクリテ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-25",
-      "end_date": "2026-12-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": null,
-      "summary": "着物作家の個展",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
       "title": "秋の特別展「昭和100年 おもちゃと暮らしの大博覧会 タイムトラベル北九州」",
@@ -2875,6 +2836,175 @@
       "family_friendly": true,
       "summary": "九工大の学園祭(模擬店・ステージ企画)",
       "source_url": "https://kyukoudaisai.jp/"
+    },
+    {
+      "title": "NiziU Live with U 2026-2027“Who？U！NiziU Fes”",
+      "venue": "北九州メッセ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "人気グループNiziUのコンサート・ライブ",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
+    },
+    {
+      "title": "R8年度舞台表現者育成事業 キタゲキスクール2026",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "舞台表現者を育成する事業プログラム",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "板櫃中学校 吹奏楽部 クリスマスコンサート",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "中学校吹奏楽部のクリスマスコンサート",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "Def Class 3rd Digital EP「Mellow & Tuff」リリースイベント",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "音楽グループの新曲リリースイベント",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "福岡ソフトバンクホークス 柳町選手 トークショー",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "プロ野球選手のトークショー",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "明治学園小学校吹奏楽部 クリスマスハンドベルコンサート",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小学校吹奏楽部のハンドベルコンサート",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "ポムポムプリン30周年スペシャルステージ ぱぴぷぺPom！",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ポムポムプリン30周年記念のステージイベント",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "第1回チャチャ紅白歌合戦",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "館内イベントの紅白歌合戦",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "サンタクロースがやってくる！",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "サンタとの撮影会・館内グリーティング",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "きた九電コロンブス〈クリスマスマルシェ〉with チャチャタウン",
+      "venue": "九州電力株式会社北九州支店",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-04",
+      "end_date": "2026-12-05",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "九州電力支店で開催のクリスマスマルシェ",
+      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
+    },
+    {
+      "title": "120年の時を越えて オールドノリタケ展",
+      "venue": "小倉井筒屋 新館7階画廊",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-02",
+      "end_date": "2026-12-08",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "ノリタケ製陶磁器の展覧会",
+      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
+    },
+    {
+      "title": "佐賀大学美術館企画展 東島毅 絵画は通り過ぎる場所となる",
+      "venue": "佐賀大学美術館",
+      "area": "佐賀市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-05",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "画家・東島毅の企画展",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "宮崎県立美術館コレクション企画 イタリア現代彫刻展",
+      "venue": "宮崎県立美術館",
+      "area": "宮崎市",
+      "schedule_type": "dated",
+      "start_date": "2026-10-31",
+      "end_date": "2026-12-23",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "イタリア現代彫刻の企画展",
+      "source_url": "https://artne.jp/event"
     }
   ]
 }
