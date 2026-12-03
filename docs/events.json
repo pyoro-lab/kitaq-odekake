@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-03",
+  "updated_at": "2026-12-04",
   "title": "北九州おでかけ情報まとめ",
-  "count": 236,
+  "count": 244,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -2825,19 +2825,6 @@
       "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
-      "title": "R8年度舞台表現者育成事業 キタゲキスクール2026",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-20",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "舞台表現者を育成する事業プログラム",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "板櫃中学校 吹奏楽部 クリスマスコンサート",
       "venue": "チャチャタウン小倉",
       "area": "小倉北区",
@@ -3007,19 +2994,6 @@
       "source_url": "https://kitaq.media/146980/"
     },
     {
-      "title": "市内産ブランド野菜の販売・試食イベント",
-      "venue": "小倉駅JAM広場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-03",
-      "end_date": "2026-12-03",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "北九州産の冬野菜の販売・試食会",
-      "source_url": "https://kitaq.media/147047/"
-    },
-    {
       "title": "しめなわ祭",
       "venue": "壇之浦海岸（立石稲荷付近）",
       "area": "下関市",
@@ -3069,6 +3043,136 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "警察音楽隊によるステージ演奏",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "ファーマーズマーケットSIOIRI 4周年祭",
+      "venue": "ファーマーズマーケットSIOIRI(北九州市若松区安屋3710)",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "4周年祭、縁日やあら汁無料配布",
+      "source_url": "https://kitaq.media/147209/"
+    },
+    {
+      "title": "クリスマス＆ドッグマルシェ",
+      "venue": "花農丘公園(北九州市立総合農事センター)",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-06",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "犬同伴OKのマルシェ、キッチンカーも出店",
+      "source_url": "https://kitaq.media/147205/"
+    },
+    {
+      "title": "R8年度舞台表現者育成事業 キタゲキスクール2026",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "舞台表現者を育成する事業プログラム",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "劇団バナナ公演『Wolfgang's B…』(原文タイトル一部切れ)",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_note": "カレンダー上でタイトル末尾が切れており不明",
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "劇団バナナによる公演",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "ロディスペシャルグリーティング",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_note": "撮影会11:00・館内グリーティング13:00/15:00",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "キャラクターとの撮影・グリーティング会",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "荒川夏蓮スペシャルライブ",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "館内ステージでのスペシャルライブ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "サンライズゴスペルクワイア",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-05",
+      "end_date": "2026-12-05",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "ゴスペルクワイアのステージ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "北九州少年合唱隊",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-06",
+      "end_date": "2026-12-06",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "少年合唱隊のステージ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "ROCK★ON！！Japan Collection",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "館内ステージでの特別企画ライブ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "チャチャオールスターズ",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-31",
+      "end_date": "2026-12-31",
+      "date_note": "14:00/15:00/16:00の3回開催",
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "大晦日の館内特別ステージ",
       "source_url": "https://www.chachatown.com/eventinfo/"
     }
   ]
