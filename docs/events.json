@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-05",
+  "updated_at": "2026-12-06",
   "title": "北九州おでかけ情報まとめ",
-  "count": 247,
+  "count": 239,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -67,19 +67,6 @@
       "family_friendly": true,
       "summary": "よく見るおえかき体験講座(12",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
-    },
-    {
-      "title": "バスの運転体験会",
-      "venue": null,
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "西鉄バス運転体験・応募制",
-      "source_url": "https://kitaq.media/142506/"
     },
     {
       "title": "たのしい工作の日",
@@ -314,19 +301,6 @@
       "family_friendly": false,
       "summary": "障害者手帳を持つ13歳以上対象のボウリング大会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261015/infostation/sports.html"
-    },
-    {
-      "title": "小学生対抗ドッヂビー大会",
-      "venue": "曽根体育館",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学生チーム対抗のドッヂビー大会",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261015/ward/kokuraminami.html"
     },
     {
       "title": "クリスマススタンプラリー",
@@ -615,19 +589,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "北九州芸術劇場＋市民共同創作劇「Re:北九州の記憶」",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "市民参加の創作劇公演",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "イルミネーション2026 門司港レトロ浪漫灯彩",
       "venue": "門司港レトロ地区",
       "area": "門司区",
@@ -678,19 +639,6 @@
       "family_friendly": true,
       "summary": "黒崎駅前エリアのイルミネーション",
       "source_url": "https://kitaq.media/145343/"
-    },
-    {
-      "title": "MEGA LOVE FES",
-      "venue": "AIMビル3階 会議場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "最大400名規模の婚活・出会いイベント",
-      "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
       "title": "秋季特別展「金色のお経 国宝銅板法華経と聖地四王寺山の経筒」",
@@ -860,19 +808,6 @@
       "family_friendly": false,
       "summary": "大友良英とYCAMによる新作展",
       "source_url": "https://artne.jp/event"
-    },
-    {
-      "title": "MEGA LOVE FES～恋が動き出す出会いの祭典～",
-      "venue": "AIM3F(西日本総合展示場)",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "最大400名規模の出会い・恋活イベント",
-      "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
       "title": "アジア美術の歩き方 南アジア特別編 対立の先へー光の水脈をめぐる旅",
@@ -1083,19 +1018,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "星の観望の夕べ",
-      "venue": "スペースLABO",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "屋上望遠鏡で土星などを観察",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
-    },
-    {
       "title": "アクアビクス",
       "venue": "新門司温水プール",
       "area": "門司区",
@@ -1265,19 +1187,6 @@
       "source_url": "https://kitaq.media/146190/"
     },
     {
-      "title": "農福連携マルシェ",
-      "venue": "小倉駅JAM広場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "障害者就労施設の農産物・加工品販売",
-      "source_url": "https://kitaq.media/147111/"
-    },
-    {
       "title": "実とタネのふしぎ観察会",
       "venue": "平尾台自然観察センター",
       "area": "小倉南区",
@@ -1314,7 +1223,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "車両行進・模擬訓練・装備品展示",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
+      "source_url": "https://kitaq.media/147133/"
     },
     {
       "title": "北九州雅会邦楽合奏団 定期演奏会",
@@ -1538,19 +1447,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
     },
     {
-      "title": "お兄さんたちと♪親子体操教室",
-      "venue": "子育てふれあい交流プラザ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "2歳以上の未就学児と保護者向け体操",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
-    },
-    {
       "title": "赤ちゃん同窓会・クリスマス会",
       "venue": "子育てふれあい交流プラザ",
       "area": "小倉北区",
@@ -1666,19 +1562,6 @@
       "family_friendly": true,
       "summary": "小児・乳幼児の応急手当を学ぶ講習",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/study.html"
-    },
-    {
-      "title": "区民文化祭 バレエ発表会",
-      "venue": "北九州芸術劇場 大ホール（リバーウォーク北九州6階）",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "区民によるバレエ発表会(入場整理券必要)",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/kokurakita.html"
     },
     {
       "title": "保護ネコ譲渡会",
@@ -2004,19 +1887,6 @@
       "family_friendly": false,
       "summary": "ライフスタイルをテーマにした展示",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
-      "title": "北九州芸術劇場＋市民共同創作劇 Re:北九州の記憶～未…",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": "タイトル後半不明",
-      "date_confidence": "estimated",
-      "family_friendly": null,
-      "summary": "市民参加の創作劇公演",
-      "source_url": "https://riverwalk.co.jp/event/"
     },
     {
       "title": "海峡クリスマス",
@@ -2734,19 +2604,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "北九州芸術劇場＋市民共同創作劇「Re:北九州の記憶～未来へ～」",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": "タイトルが「未…」で途切れ、正式名称は推定",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "市民参加の創作劇公演",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "上野昌子個展「Our Days―ぼくらの日々」",
       "venue": "合同会社書肆吾輩堂",
       "area": "福岡市",
@@ -2903,19 +2760,6 @@
       "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
-      "title": "きた九電コロンブス〈クリスマスマルシェ〉with チャチャタウン",
-      "venue": "九州電力株式会社北九州支店",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-04",
-      "end_date": "2026-12-05",
-      "date_note": "12/4 11:00〜16:00・12/5 10:30〜16:00",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "九州電力支店で開催のクリスマスマルシェ",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
       "title": "120年の時を越えて オールドノリタケ展",
       "venue": "小倉井筒屋 新館7階画廊",
       "area": "小倉北区",
@@ -2965,7 +2809,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "世界の雑貨とグルメが並ぶクリスマスマーケット",
-      "source_url": "https://kitaq.media/147051/"
+      "source_url": "https://kitaq.media/147288/"
     },
     {
       "title": "ゴーゴーカレーデリスタンド ゆめマート永犬丸店",
@@ -3106,21 +2950,8 @@
       "end_date": "2026-12-13",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": true,
       "summary": "館内ステージでのスペシャルライブ",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
-      "title": "サンライズゴスペルクワイア",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": null,
-      "summary": "ゴスペルクワイアのステージ",
       "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
@@ -3145,7 +2976,7 @@
       "end_date": "2026-12-26",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": true,
       "summary": "館内ステージでの特別企画ライブ",
       "source_url": "https://www.chachatown.com/eventinfo/"
     },
@@ -3158,22 +2989,9 @@
       "end_date": "2026-12-31",
       "date_note": "14:00/15:00/16:00の3回開催",
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": true,
       "summary": "大晦日の館内特別ステージ",
       "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
-      "title": "名探偵コナン 謎解きモンタージュラリー",
-      "venue": "サニーサイドモール小倉",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-05",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "コナンの謎解きラリーと撮影会",
-      "source_url": "https://kitaq.media/147128/"
     },
     {
       "title": "保護犬譲渡会",
@@ -3213,6 +3031,84 @@
       "family_friendly": true,
       "summary": "ワークショップと販売ブースの冬祭り",
       "source_url": "https://kitaq.media/147142/"
+    },
+    {
+      "title": "北九州ゆめみらいワーク2026",
+      "venue": "北九州メッセ(旧西日本総合展示場新館)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-12",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "親子で楽しめる仕事体験19ブース・入場無料予約不要",
+      "source_url": "https://kitaq.media/146433/"
+    },
+    {
+      "title": "スイーツ店「Lundé(ランデ)」オープン",
+      "venue": "Lundé(ランデ)・JR小倉駅から徒歩7分",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-11-07",
+      "end_date": "2026-12-07",
+      "date_note": "11月7日オープン",
+      "date_confidence": "estimated",
+      "family_friendly": null,
+      "summary": "季節の果物を使った手作りパフェ・スイーツ店",
+      "source_url": "https://kitaq.media/147002/"
+    },
+    {
+      "title": "PLAY!CHRISTMAS MARKET!",
+      "venue": "THE OUTLETS KITAKYUSHU フードフォレスト内共有通路",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "屋内クリスマスマーケット、ホリデー雑貨の買い物",
+      "source_url": "https://kitaq.media/147146/"
+    },
+    {
+      "title": "福岡わんわんクリスマス2026",
+      "venue": "THE OUTLETS KITAKYUSHU",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "犬と楽しむクリスマスマーケット、100店舗以上出店",
+      "source_url": "https://kitaq.media/147146/"
+    },
+    {
+      "title": "北九州ゆめみらいワーク2026",
+      "venue": "北九州メッセ(西日本総合展示場新館)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-10",
+      "end_date": "2026-12-12",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "中高生向け仕事・進学体験イベント",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
+    },
+    {
+      "title": "May music factory クリスマスライブ",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "クリスマステーマのライブ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
     }
   ]
 }
