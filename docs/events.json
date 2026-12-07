@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "title": "北九州おでかけ情報まとめ",
-  "count": 212,
+  "count": 210,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -1460,19 +1460,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatanishi.html"
     },
     {
-      "title": "BZoo(バズー)",
-      "venue": "北九州市小倉南区朽網西",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-07",
-      "date_note": "11月7日オープン",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "動物と触れ合えるカフェの2号店",
-      "source_url": "https://kitaq.media/146979/"
-    },
-    {
       "title": "トヨタヴェルブリッツ対栃木ホンダヒート(ジャパンラグビーリーグワン2026-27)",
       "venue": "ミクニワールドスタジアム北九州",
       "area": "小倉北区",
@@ -2643,19 +2630,6 @@
       "source_url": "https://kitaq.media/146433/"
     },
     {
-      "title": "スイーツ店「Lundé(ランデ)」オープン",
-      "venue": "Lundé(ランデ)・JR小倉駅から徒歩7分",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-07",
-      "end_date": "2026-12-07",
-      "date_note": "11月7日オープン",
-      "date_confidence": "estimated",
-      "family_friendly": null,
-      "summary": "季節の果物を使った手作りパフェ・スイーツ店",
-      "source_url": "https://kitaq.media/147002/"
-    },
-    {
       "title": "PLAY!CHRISTMAS MARKET!",
       "venue": "THE OUTLETS KITAKYUSHU フードフォレスト内共有通路",
       "area": "八幡東区",
@@ -2742,7 +2716,7 @@
       "end_date": "2026-12-13",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "カンボジアの絹織物についての講座",
       "source_url": "https://artne.jp/event"
     },
