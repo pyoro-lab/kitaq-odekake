@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-08",
+  "updated_at": "2026-12-09",
   "title": "北九州おでかけ情報まとめ",
-  "count": 210,
+  "count": 211,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -186,17 +186,17 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/study.html"
     },
     {
-      "title": "小倉クリスマスマーケット＆キャッスル",
-      "venue": "紫川周辺",
-      "area": "小倉北区",
+      "title": "海峡ファンファーレ～恋と花火と音楽と。～",
+      "venue": "カモンワーフ",
+      "area": "下関市",
       "schedule_type": "dated",
-      "start_date": "2026-11-20",
-      "end_date": "2026-12-25",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
       "date_note": null,
       "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "小倉のクリスマスマーケットと点灯式",
-      "source_url": "https://riverwalk.co.jp/event/"
+      "summary": "冬花火とサックス侍のステージ、花火×シャボン玉のナイトバブル",
+      "source_url": "https://kitaq.media/147267/"
     },
     {
       "title": "紫川ナイトスペクタクル",
@@ -225,17 +225,17 @@
       "source_url": "https://kitaq.media/145396/"
     },
     {
-      "title": "バックヤードで“マニアックガイドツアー”",
-      "venue": "海響館",
-      "area": "下関市",
+      "title": "全国ぐるっとグルメフェス",
+      "venue": "小倉井筒屋 本館8階催場",
+      "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2027-02-28",
-      "date_note": "令和8年12月1日～令和8年2月28日(表記ママ、翌年2月の意と判断)",
-      "date_confidence": "estimated",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-15",
+      "date_note": null,
+      "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "水族館バックヤード見学ツアー(要予約)",
-      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
+      "summary": "全国41社の海鮮・熟成肉・スイーツなどを実演販売する物産フェス",
+      "source_url": "https://kitaq.media/147236/"
     },
     {
       "title": "小倉イルミネーション",
@@ -316,6 +316,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatahigashi.html"
     },
     {
+      "title": "小倉クリスマスマーケット＆キャッスル",
+      "venue": "紫川周辺",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-11-20",
+      "end_date": "2026-12-25",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小倉のクリスマスマーケットと点灯式",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
       "title": "小倉工場鉄道ランド 特別ツアー(12月19日)",
       "venue": "小倉総合車両センター",
       "area": "小倉北区",
@@ -327,6 +340,19 @@
       "family_friendly": true,
       "summary": "工場見学・車内放送体験・制服試着ができる鉄道ツアー",
       "source_url": "https://kitaq.media/146689/"
+    },
+    {
+      "title": "バックヤードで“マニアックガイドツアー”",
+      "venue": "海響館",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-01",
+      "end_date": "2027-02-28",
+      "date_note": "令和8年12月1日～令和8年2月28日(表記ママ、翌年2月の意と判断)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "水族館バックヤード見学ツアー(要予約)",
+      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
     },
     {
       "title": "「光のアート」点灯式とクリスマスマーケット+スイーツ角打ちイベント",
@@ -2433,19 +2459,6 @@
       "family_friendly": true,
       "summary": "サンタとの撮影会・館内グリーティング",
       "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
-      "title": "120年の時を越えて オールドノリタケ展",
-      "venue": "小倉井筒屋 新館7階画廊",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-02",
-      "end_date": "2026-12-08",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "ノリタケ製陶磁器の展覧会",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
       "title": "佐賀大学美術館企画展 東島毅 絵画は通り過ぎる場所となる",
