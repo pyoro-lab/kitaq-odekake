@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "title": "北九州おでかけ情報まとめ",
-  "count": 211,
+  "count": 209,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -238,19 +238,6 @@
       "source_url": "https://kitaq.media/147236/"
     },
     {
-      "title": "小倉イルミネーション",
-      "venue": "鷗外橋、紫川河畔ほか",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-20",
-      "end_date": "2027-01-11",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "紫川沿いを彩る冬のイルミネーション",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/kokurakita.html"
-    },
-    {
       "title": "園内ガイドツアー",
       "venue": "響灘ビオトープ",
       "area": "若松区",
@@ -342,19 +329,6 @@
       "source_url": "https://kitaq.media/146689/"
     },
     {
-      "title": "バックヤードで“マニアックガイドツアー”",
-      "venue": "海響館",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2027-02-28",
-      "date_note": "令和8年12月1日～令和8年2月28日(表記ママ、翌年2月の意と判断)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "水族館バックヤード見学ツアー(要予約)",
-      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
-    },
-    {
       "title": "「光のアート」点灯式とクリスマスマーケット+スイーツ角打ちイベント",
       "venue": "レインボー広場",
       "area": "八幡東区",
@@ -394,19 +368,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/infostation/goout.html"
     },
     {
-      "title": "クリスマスゲートパークin福岡大名ガーデンシティ",
-      "venue": "福岡大名ガーデンシティ",
-      "area": "福岡市",
-      "schedule_type": "dated",
-      "start_date": "2026-11-13",
-      "end_date": "2026-12-25",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "クリスマスをテーマにしたパーク企画",
-      "source_url": "https://artne.jp/event"
-    },
-    {
       "title": "木屋瀬いろは歌留多大会",
       "venue": "長崎街道木屋瀬宿記念館こやのせ座",
       "area": "八幡西区",
@@ -418,6 +379,19 @@
       "family_friendly": true,
       "summary": "親子で参加できる歌留多トーナメント",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
+    },
+    {
+      "title": "貨物列車の企画展",
+      "venue": "九州鉄道記念館",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-08",
+      "end_date": "2026-12-14",
+      "date_note": "12月14日まで開催中(最終日は14時まで)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "貨物列車と機関車を写真・資料で振り返る企画展",
+      "source_url": "https://kitaq.media/147475/"
     },
     {
       "title": "キッズメディカルフィットネス無料体験会",
@@ -444,6 +418,19 @@
       "family_friendly": true,
       "summary": "サラダ&デザートバー登場の焼肉店リニューアル",
       "source_url": "https://kitaq.media/146864/"
+    },
+    {
+      "title": "小倉イルミネーション",
+      "venue": "鷗外橋、紫川河畔ほか",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-11-20",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "紫川沿いを彩る冬のイルミネーション",
+      "source_url": "https://kitaq.media/147311/"
     },
     {
       "title": "室内講座「恐竜この1年」",
@@ -498,6 +485,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/infostation/sports.html"
     },
     {
+      "title": "バックヤードで“マニアックガイドツアー”",
+      "venue": "海響館",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-01",
+      "end_date": "2027-02-28",
+      "date_note": "令和8年12月1日～令和8年2月28日(表記ママ、翌年2月の意と判断)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "水族館バックヤード見学ツアー(要予約)",
+      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
+    },
+    {
       "title": "#WEST LIGHT STORY デジタルスタンプラリー",
       "venue": "八幡西区内イルミネーション全10スポット",
       "area": "八幡西区",
@@ -535,6 +535,19 @@
       "family_friendly": true,
       "summary": "新幹線モチーフの親子向け企画",
       "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "クリスマスゲートパークin福岡大名ガーデンシティ",
+      "venue": "福岡大名ガーデンシティ",
+      "area": "福岡市",
+      "schedule_type": "dated",
+      "start_date": "2026-11-13",
+      "end_date": "2026-12-25",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "クリスマスをテーマにしたパーク企画",
+      "source_url": "https://artne.jp/event"
     },
     {
       "title": "イルミネーション2026 門司港レトロ浪漫灯彩",
@@ -795,19 +808,6 @@
       "family_friendly": null,
       "summary": "高倉健の映画ポスター企画展(約160点)",
       "source_url": "https://kitaq.media/145111/"
-    },
-    {
-      "title": "黒崎リブート！〜次世代につなぐまちづくり",
-      "venue": "八幡西生涯学習総合センター",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-09-29",
-      "end_date": "2026-12-09",
-      "date_note": "9/29,10/14・28,11/11・25,12/9の全6回(平日夜中心)",
-      "date_confidence": "estimated",
-      "family_friendly": false,
-      "summary": "黒崎の未来を考える連続講座",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/260901/ward/yahatanishi.html"
     },
     {
       "title": "シュガーロード周遊デジタルスタンプラリー",
@@ -1811,32 +1811,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
-      "title": "シルバーフェスタ北九州",
-      "venue": "小倉駅JAM広場",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "シルバーフェスタ北九州",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "ヒビキノシネマ(バーレスク上映)",
-      "venue": "学術研究都市学術情報センター",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-09",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "ヒビキノシネマ(バーレスク上映",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
       "title": "野鳥観察会「鳥観んぐ」",
       "venue": "響灘ビオトープ",
       "area": null,
@@ -2742,7 +2716,7 @@
       "end_date": "2027-02-01",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "美術展",
       "source_url": "https://artne.jp/event"
     }
