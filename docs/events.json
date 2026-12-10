@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-11",
   "title": "北九州おでかけ情報まとめ",
-  "count": 209,
+  "count": 212,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -1655,6 +1655,19 @@
       "source_url": "https://kitaq.media/146745/"
     },
     {
+      "title": "蚤の市 – Gypso Market – in 小倉駅",
+      "venue": "小倉駅 JAM広場イベントスペース",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ハンドメイド雑貨が並ぶ蚤の市、購入でプレゼント企画も",
+      "source_url": "https://kitaq.media/147525/"
+    },
+    {
       "title": "海峡クリスマス",
       "venue": "リゾナーレ下関",
       "area": "下関市",
@@ -2227,6 +2240,32 @@
       "source_url": "https://artne.jp/event"
     },
     {
+      "title": "若松ハーベストウインター(Wakamatsu Harvest Winter)",
+      "venue": "若松区内飲食店13店舗",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-11",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "若松の冬の特産品を使った期間限定メニューの食べ歩き",
+      "source_url": "https://kitaq.media/147498/"
+    },
+    {
+      "title": "おやつ博覧会",
+      "venue": "TSUTAYA BOOKSTORE サンリブ三ヶ森",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "全国の銘菓170種類以上が集まる物産イベント",
+      "source_url": "https://kitaq.media/147587/"
+    },
+    {
       "title": "小倉南イルミネーションinサニモ",
       "venue": "サニーサイドモール小倉",
       "area": "小倉南区",
@@ -2316,6 +2355,19 @@
       "family_friendly": false,
       "summary": "展覧会",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "魚町サンタポスト",
+      "venue": "クロスロード魚町前(魚町銀天街)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-09",
+      "end_date": "2026-12-13",
+      "date_note": "12月13日まで設置。開始日は本文に記載無し(12/9時点で設置確認)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "手紙を投函するとサンタから返事が届くポスト",
+      "source_url": "https://kitaq.media/147660/"
     },
     {
       "title": "工大祭(九州工業大学 戸畑キャンパス)",
@@ -2472,19 +2524,6 @@
       "family_friendly": true,
       "summary": "金沢カレーのトレーラーハウス型店舗が新オープン",
       "source_url": "https://kitaq.media/146980/"
-    },
-    {
-      "title": "しめなわ祭",
-      "venue": "壇之浦海岸（立石稲荷付近）",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-10",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "壇之浦の海中の大石にしめなわを張る神事",
-      "source_url": "https://shimonoseki.goguynet.jp/2026/12/01/shimenawa-matsuri/"
     },
     {
       "title": "2026年度全国『検査と健康展』in FUKUOKA",
