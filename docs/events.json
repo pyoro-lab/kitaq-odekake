@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-12",
+  "updated_at": "2026-12-13",
   "title": "北九州おでかけ情報まとめ",
-  "count": 275,
+  "count": 260,
   "events": [
     {
       "title": "森崎和江展 響きあういのち、響きあうことば",
@@ -106,19 +106,6 @@
       "family_friendly": true,
       "summary": "中学生の部と一般の部に分かれた卓球大会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/sports.html"
-    },
-    {
-      "title": "Out of KidZania in 北九州2026",
-      "venue": "北九州メッセ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "仕事体験イベント、小1〜高3対象・事前申込制",
-      "source_url": "https://kitaq.media/144060/"
     },
     {
       "title": "東田ミュージアムパーク 子どもスクール",
@@ -248,7 +235,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "全国41社の海鮮・熟成肉・スイーツなどを実演販売する物産フェス",
-      "source_url": "https://kitaq.media/147236/"
+      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
       "title": "園内ガイドツアー",
@@ -446,19 +433,6 @@
       "source_url": "https://kitaq.media/146864/"
     },
     {
-      "title": "室内講座「恐竜この1年」",
-      "venue": "いのちのたび博物館",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "今年の恐竜研究を振り返る講座",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/infostation/goout.html"
-    },
-    {
       "title": "漫画スクール",
       "venue": "漫画ミュージアム",
       "area": "小倉北区",
@@ -509,19 +483,6 @@
       "family_friendly": true,
       "summary": "イルミネーション巡りのデジタルスタンプラリー",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/ward/yahatanishi.html"
-    },
-    {
-      "title": "ウェルとばた クリスマスミニコンサート",
-      "venue": "ウェルとばた 2階交流プラザ特設ステージ",
-      "area": "戸畑区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "中学生吹奏楽部によるハンドベル演奏",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/tobata.html"
     },
     {
       "title": "からぴちエクスプレス～山陽新幹線に乗って！～",
@@ -907,7 +868,7 @@
       "schedule_type": "dated",
       "start_date": "2026-11-14",
       "end_date": "2026-12-13",
-      "date_note": null,
+      "date_note": "終了間近",
       "date_confidence": "exact",
       "family_friendly": false,
       "summary": "神々を描いた絵巻・絵画の展覧会",
@@ -937,19 +898,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "館内のクリスマス装飾イベント",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
-      "title": "劇団バナナ公演『Wolfgang's B…』",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "タイトル後半は原文で文字化け(&#8217;s B…)",
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "劇団バナナによる演劇公演",
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
@@ -1096,19 +1044,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
     },
     {
-      "title": "はじめての「アニメーション制作体験」",
-      "venue": "漫画ミュージアム（あるあるシティ6階）",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学3〜6年生対象のアニメ制作体験",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
-    },
-    {
       "title": "ぺったんぺったんお餅つき",
       "venue": "かぐめよし少年自然の家",
       "area": "小倉南区",
@@ -1252,19 +1187,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
     },
     {
-      "title": "親子クッキング教室〜クリスマスver.",
-      "venue": "子どもの館",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学生と保護者でケーキ作り",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
-    },
-    {
       "title": "親子リズム体操",
       "venue": "子どもの館",
       "area": "八幡西区",
@@ -1314,19 +1236,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "紅葉期のフェア。マルシェやバルーングリーティングも",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
-    },
-    {
-      "title": "正月飾りを作ろう！",
-      "venue": "到津の森公園",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "お正月飾りの手作り体験",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
     },
     {
@@ -1707,19 +1616,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
-      "title": "こどランド こどものためのクリスマス",
-      "venue": "総合農事センター",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-13",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "こどランド こどものためのクリ",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
       "title": "植物講座「森林インストラクターとあるく白野江の森」",
       "venue": "白野江植物公園",
       "area": null,
@@ -1798,19 +1694,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
-      "title": "野鳥観察会「鳥観んぐ」",
-      "venue": "響灘ビオトープ",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "野鳥観察会「鳥観んぐ」",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
       "title": "櫓山荘子ども俳句大会 入賞作品展示",
       "venue": "文学館(小倉北区城内)",
       "area": null,
@@ -1821,19 +1704,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "櫓山荘子ども俳句大会 入賞作品",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "櫓山荘子ども俳句大会 表彰式",
-      "venue": "生涯学習総合センター",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "櫓山荘子ども俳句大会 表彰式",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
@@ -2058,19 +1928,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
-      "title": "駅員さん体験イベント",
-      "venue": "子どもの館",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "駅員さん体験イベント",
-      "source_url": "https://kitaq.media/147515/"
-    },
-    {
       "title": "サムくんとメロンちゃんのゆかいなピエロショー",
       "venue": "子どもの館",
       "area": "八幡西区",
@@ -2224,7 +2081,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "若松の冬の特産品を使った期間限定メニューの食べ歩き",
-      "source_url": "https://kitaq.media/147498/"
+      "source_url": "https://kitaq.media/147619/"
     },
     {
       "title": "おやつ博覧会",
@@ -2591,45 +2448,6 @@
       "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
-      "title": "板櫃中学校 吹奏楽部 クリスマスコンサート",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "11:00〜",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "中学校吹奏楽部のクリスマスコンサート",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
-      "title": "Def Class 3rd Digital EP「Mellow & Tuff」リリースイベント",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "12:00〜",
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "音楽グループの新曲リリースイベント",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
-      "title": "福岡ソフトバンクホークス 柳町選手 トークショー",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "15:00〜",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "プロ野球選手のトークショー",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
       "title": "明治学園小学校吹奏楽部 クリスマスハンドベルコンサート",
       "venue": "チャチャタウン小倉",
       "area": "小倉北区",
@@ -2734,19 +2552,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "WORLD LAUGH rライブ",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "17:00〜",
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "お笑いライブ",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
       "title": "警察音楽隊ステージ",
       "venue": "チャチャタウン小倉",
       "area": "小倉北区",
@@ -2786,26 +2591,13 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "劇団バナナ公演『Wolfgang's B…』(原文タイトル一部切れ)",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": "カレンダー上でタイトル末尾が切れており不明",
-      "date_confidence": "exact",
-      "family_friendly": null,
-      "summary": "劇団バナナによる公演",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "荒川夏蓮スペシャルライブ",
       "venue": "チャチャタウン小倉",
       "area": "小倉北区",
       "schedule_type": "dated",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "date_note": null,
+      "date_note": "13:00/15:00",
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "館内ステージでのスペシャルライブ",
@@ -2818,7 +2610,7 @@
       "schedule_type": "dated",
       "start_date": "2026-12-26",
       "end_date": "2026-12-26",
-      "date_note": null,
+      "date_note": "14:00〜",
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "館内ステージでの特別企画ライブ",
@@ -2849,19 +2641,6 @@
       "family_friendly": false,
       "summary": "豊臣秀吉と毛利氏の関係を紹介する展示",
       "source_url": "https://shimonoseki.goguynet.jp/2026/12/03/hideyoshi-mori-exhibition/"
-    },
-    {
-      "title": "北九州ゆめみらいワーク2026",
-      "venue": "北九州メッセ(旧西日本総合展示場新館)",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "親子で楽しめる仕事体験19ブース・入場無料予約不要",
-      "source_url": "https://kitaq.media/146433/"
     },
     {
       "title": "PLAY!CHRISTMAS MARKET!",
@@ -2903,26 +2682,13 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
     },
     {
-      "title": "北九州ゆめみらいワーク2026",
-      "venue": "北九州メッセ(西日本総合展示場新館)",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-10",
-      "end_date": "2026-12-12",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "中高生向け仕事・進学体験イベント",
-      "source_url": "https://hello-kitakyushu.or.jp/event/"
-    },
-    {
       "title": "May music factory クリスマスライブ",
       "venue": "チャチャタウン小倉",
       "area": "小倉北区",
       "schedule_type": "dated",
       "start_date": "2026-12-13",
       "end_date": "2026-12-13",
-      "date_note": null,
+      "date_note": "14:00/16:00",
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "クリスマステーマのライブ",
@@ -3577,6 +3343,45 @@
       "family_friendly": false,
       "summary": "クロール・背泳ぎの水泳教室、18歳以上対象",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/ward/tobata.html"
+    },
+    {
+      "title": "「北九州市都市ブランド創造プロジェクト2027」－最新技術×音楽×食－AI時代の「知」と「感性」を考える特別企画",
+      "venue": "J:COM北九州芸術劇場 大ホール",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-03-07",
+      "end_date": "2027-03-07",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "AI時代の感性を考える講演と音楽・食の特別企画",
+      "source_url": "https://www.city.kitakyushu.lg.jp/contents/p265_00004.html"
+    },
+    {
+      "title": "こどランド こどものためのクリスマス",
+      "venue": "総合農事センター",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "こどランド こどものためのクリ",
+      "source_url": "https://kitaq.media/147503/"
+    },
+    {
+      "title": "みんなとつくる1周年(大里の寄り場1周年記念イベント)",
+      "venue": "大里の寄り場・てとて食堂",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-13",
+      "end_date": "2026-12-13",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "商店街クイズラリー・ものづくり体験など地域交流イベント",
+      "source_url": "https://kitaq.media/147390/"
     }
   ]
 }
