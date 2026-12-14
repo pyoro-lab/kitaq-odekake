@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-14",
+  "updated_at": "2026-12-15",
   "title": "北九州おでかけ情報まとめ",
-  "count": 229,
+  "count": 232,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -170,7 +170,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "冬花火とサックス侍のステージ、花火×シャボン玉のナイトバブル",
-      "source_url": "https://kitaq.media/147267/"
+      "source_url": "https://shimonoseki.goguynet.jp/2026/12/13/kaikyo-fanfare-winter/"
     },
     {
       "title": "紫川ナイトスペクタクル",
@@ -366,19 +366,6 @@
       "family_friendly": true,
       "summary": "親子で参加できる歌留多トーナメント",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
-    },
-    {
-      "title": "貨物列車の企画展",
-      "venue": "九州鉄道記念館",
-      "area": "門司区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-08",
-      "end_date": "2026-12-14",
-      "date_note": "12月14日まで開催中(最終日は14時まで)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "貨物列車と機関車を写真・資料で振り返る企画展",
-      "source_url": "https://kitaq.media/147475/"
     },
     {
       "title": "キッズメディカルフィットネス無料体験会",
@@ -1067,19 +1054,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "1歳児と保護者向けリズム体操",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
-    },
-    {
-      "title": "赤ちゃん同窓会・クリスマス会",
-      "venue": "子育てふれあい交流プラザ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-14",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "乳幼児と保護者の交流会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
     },
     {
@@ -1850,19 +1824,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "出発進行！からぴちエクスプレス～山陽新幹線に乗って！～",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-10-09",
-      "end_date": "2026-12-27",
-      "date_note": "記事中でタイトルが途中で切れており詳細未取得",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "新幹線モチーフの子ども向け企画",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "上野昌子個展「Our Days―ぼくらの日々」",
       "venue": "合同会社書肆吾輩堂",
       "area": "福岡市",
@@ -1949,7 +1910,7 @@
       "end_date": "2027-01-01",
       "date_note": "12月2日オープン",
       "date_confidence": "estimated",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "カフェ＆ギャラリーの新規オープン",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
@@ -2979,6 +2940,84 @@
       "family_friendly": true,
       "summary": "忘れ物と不用品で作ったクリスマスツリー展示と譲渡会",
       "source_url": "https://kitaq.media/147725/"
+    },
+    {
+      "title": "コクラミナミランチマーケット",
+      "venue": "小倉南区役所 区民ひろば",
+      "area": "小倉南区",
+      "schedule_type": "recurring",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "平日定期開催、2026年は12月18日まで(2027年は3月頃再開予定)",
+      "date_confidence": "estimated",
+      "family_friendly": null,
+      "summary": "区役所前で日替わりキッチンカーのランチ市",
+      "source_url": "https://kitaq.media/147693/"
+    },
+    {
+      "title": "出発進行！からぴちエクスプレス～山陽新幹線に乗って！～",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-10-09",
+      "end_date": "2026-12-27",
+      "date_note": "記事中でタイトルが途中で切れており詳細未取得",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "新幹線モチーフの子ども向け企画",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "フロノバ",
+      "venue": "九州大学 大橋キャンパス 映像音響ラウンジ",
+      "area": "福岡市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-18",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "合同会社書肆吾輩堂による展覧会",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "田中千智「映画の仕事」福岡展",
+      "venue": "On your marks",
+      "area": "福岡市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-15",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "写真家田中千智の映画の仕事をテーマにした展覧会",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "セレクション展2026",
+      "venue": "EUREKA",
+      "area": "福岡市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-26",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "ギャラリーのグループ展",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "菅原道真公1125年 太宰府天満宮式年大祭記念 神戸智行―千年を描く―",
+      "venue": "太宰府天満宮 宝物殿",
+      "area": "太宰府市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2027-05-09",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "太宰府天満宮1125年記念の日本画展",
+      "source_url": "https://artne.jp/event"
     }
   ]
 }
