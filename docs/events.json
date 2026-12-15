@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-15",
+  "updated_at": "2026-12-16",
   "title": "北九州おでかけ情報まとめ",
-  "count": 232,
+  "count": 233,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -197,19 +197,6 @@
       "family_friendly": true,
       "summary": "ウッドデッキが光るイルミネーション",
       "source_url": "https://kitaq.media/145396/"
-    },
-    {
-      "title": "全国ぐるっとグルメフェス",
-      "venue": "小倉井筒屋 本館8階催場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "全国41社の海鮮・熟成肉・スイーツなどを実演販売する物産フェス",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
       "title": "園内ガイドツアー",
@@ -823,19 +810,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "〈彩乃庵〉創作手染め服と小物展",
-      "venue": "小倉井筒屋 本館6階リビング特設会場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-15",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "手染めの服や小物の展示",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
       "title": "エリック・カール展 はじまりは、はらぺこあおむし",
       "venue": "福岡県立美術館",
       "area": "福岡市",
@@ -1041,19 +1015,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "小中学生対象・全5回の茶道教室",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
-    },
-    {
-      "title": "親子リズム体操",
-      "venue": "子どもの館",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-15",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "1歳児と保護者向けリズム体操",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/event.html"
     },
     {
@@ -1899,7 +1860,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "小倉のクリスマスマーケットと点灯式",
-      "source_url": "https://kitaq.media/147459/"
+      "source_url": "https://riverwalk.co.jp/event/"
     },
     {
       "title": "ARTIQUE CAFE＆GALLERY オープン",
@@ -3017,6 +2978,58 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "太宰府天満宮1125年記念の日本画展",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "ポケモンしんかラリー",
+      "venue": "イオンモール八幡東",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-25",
+      "date_note": "開催中(開始日は記事に明記なし、12月25日まで)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "館内を巡るポケモンのデジタルスタンプラリー",
+      "source_url": "https://kitaq.media/147720/"
+    },
+    {
+      "title": "新春！あったかグルメと日本酒フェス",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "あったかグルメと日本酒を楽しむ新春フェス",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "神戸智行―千年を描く―(太宰府天満宮式年大祭記念)",
+      "venue": "太宰府天満宮 宝物殿",
+      "area": "太宰府市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2027-05-09",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "日本画家・神戸智行の個展、式年大祭記念",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "木浦奈津子展「とおくからみてる」",
+      "venue": "鹿児島県霧島アートの森",
+      "area": "鹿児島県(姶良郡湧水町)",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2027-02-14",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "現代美術家・木浦奈津子の個展",
       "source_url": "https://artne.jp/event"
     }
   ]
