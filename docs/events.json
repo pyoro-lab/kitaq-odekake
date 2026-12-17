@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "title": "北九州おでかけ情報まとめ",
-  "count": 237,
+  "count": 241,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -184,6 +184,19 @@
       "family_friendly": true,
       "summary": "紫川で楽しむ光と音の夜間ショー",
       "source_url": "https://kitaq.media/146395/"
+    },
+    {
+      "title": "オヤジ展",
+      "venue": "大連友好記念館(2階)",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "35歳以上の男性6人による個性的な作品展",
+      "source_url": "https://kitaq.media/147914/"
     },
     {
       "title": "冬の皿倉テラス イルミネーション",
@@ -2110,19 +2123,6 @@
       "source_url": "https://kitaq.media/146980/"
     },
     {
-      "title": "警察音楽隊ステージ",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "date_note": "10:00〜",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "警察音楽隊によるステージ演奏",
-      "source_url": "https://www.chachatown.com/eventinfo/"
-    },
-    {
       "title": "月に一度のAfternoon Live♪",
       "venue": "旧安川邸",
       "area": "戸畑区",
@@ -2419,19 +2419,6 @@
       "date_confidence": "exact",
       "family_friendly": null,
       "summary": "4人の作家による創作展",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
-    },
-    {
-      "title": "一緒にあそぼう",
-      "venue": "子育てふれあい交流プラザ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-17",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "保育士と保護者・未就学児が触れ合って遊ぶ会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
@@ -3083,6 +3070,71 @@
       "family_friendly": true,
       "summary": "井筒屋内のクリスマスマーケット",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
+    },
+    {
+      "title": "NiziUと巡る、光の物語(コラボツリー・フォトパネル)",
+      "venue": "小倉駅周辺(アミュプラザ小倉・ビエラ小倉ほか)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-18",
+      "end_date": "2026-12-25",
+      "date_note": "施設ごとに設置期間が異なる(アミュプラザ3F12/18-25、KOKURA DANCE STATION12/18-20、ビエラ小倉12/21-25)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "NiziU公演に合わせた駅周辺のコラボツリー・フォトパネル",
+      "source_url": "https://kitaq.media/147991/"
+    },
+    {
+      "title": "プラネタリウムで星空体験",
+      "venue": "サニーサイドモール小倉",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "エアドームで星空投影、レシート提示とLINE登録で参加",
+      "source_url": "https://kitaq.media/147910/"
+    },
+    {
+      "title": "ウィンター・ブライト・ハーモニー",
+      "venue": "小倉駅JAM広場",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "プロ・地元アーティスト5組による無料の音楽ステージ",
+      "source_url": "https://kitaq.media/147921/"
+    },
+    {
+      "title": "冬のレーザーショー in 二島西公園",
+      "venue": "二島西公園",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "レーザーショー・イルミネーション・飲食ブースのある冬祭り",
+      "source_url": "https://kitaq.media/147803/"
+    },
+    {
+      "title": "からぴちパラダイス ARENA TOUR 2026 〜シンフォニーエクスプレス〜",
+      "venue": "西日本総合展示場(北九州メッセ)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "からぴちのキャラクターアリーナツアー",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
     }
   ]
 }
