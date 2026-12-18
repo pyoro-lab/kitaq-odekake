@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-19",
   "title": "北九州おでかけ情報まとめ",
-  "count": 241,
+  "count": 246,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -1655,19 +1655,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
-      "title": "たのしい親子体操",
-      "venue": "子どもの館",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-18",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "たのしい親子体操",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
-    },
-    {
       "title": "遊びにおいでよ！ママフリマ",
       "venue": "山田緑地",
       "area": null,
@@ -2903,19 +2890,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "フロノバ",
-      "venue": "九州大学 大橋キャンパス 映像音響ラウンジ",
-      "area": "福岡市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-15",
-      "end_date": "2026-12-18",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": null,
-      "summary": "合同会社書肆吾輩堂による展覧会",
-      "source_url": "https://artne.jp/event"
-    },
-    {
       "title": "田中千智「映画の仕事」福岡展",
       "venue": "On your marks",
       "area": "福岡市",
@@ -3054,7 +3028,7 @@
       "end_date": "2027-01-13",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": true,
       "summary": "生活の木の手作りワークショップ",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
@@ -3135,6 +3109,97 @@
       "family_friendly": true,
       "summary": "からぴちのキャラクターアリーナツアー",
       "source_url": "https://hello-kitakyushu.or.jp/event/"
+    },
+    {
+      "title": "クリスマス夜カフェ",
+      "venue": "関門海峡ミュージアム(4階プロムナードデッキ)",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "関門海峡の夜景を望むクリスマスカフェ",
+      "source_url": "https://kitaq.media/147928/"
+    },
+    {
+      "title": "門司港レトロ Xmas Dog Market",
+      "venue": "門司港レトロ中央広場・親水広場",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ペット雑貨とフードが集まるクリスマスマルシェ",
+      "source_url": "https://kitaq.media/147926/"
+    },
+    {
+      "title": "門司港マルシェ",
+      "venue": "門司港レトロ中央広場・親水広場",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "雑貨・ハンドメイド・グルメの同時開催マルシェ",
+      "source_url": "https://kitaq.media/147926/"
+    },
+    {
+      "title": "みんなで自然を守ることを考える。",
+      "venue": "水環境館",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-19",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "水辺の環境を学ぶ親子向け体験イベント",
+      "source_url": "https://kitaq.media/147891/"
+    },
+    {
+      "title": "イオンタウン黒崎のクリスマスイベント(サンタ登場・ワークショップ)",
+      "venue": "イオンタウン黒崎",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-19",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "サンタ登場とクリスマス工作ワークショップ",
+      "source_url": "https://kitaq.media/147898/"
+    },
+    {
+      "title": "寒竹麻衣子 with GOSPEL TRAIN Choir",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "ゴスペルクワイアによるクリスマスライブ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
+    },
+    {
+      "title": "Shining Bright Dance Studio",
+      "venue": "チャチャタウン小倉",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ダンススタジオの発表ステージ",
+      "source_url": "https://www.chachatown.com/eventinfo/"
     }
   ]
 }
