@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21",
+  "updated_at": "2026-12-22",
   "title": "北九州おでかけ情報まとめ",
   "count": 201,
   "events": [
@@ -199,19 +199,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "親子体操教室「コアラくらぶ」(12月)",
-      "venue": "レインボープラザ",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-21",
-      "end_date": "2026-12-21",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "1歳以上親子のリズムダンス体験",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatahigashi.html"
-    },
-    {
       "title": "「光のアート」点灯式とクリスマスマーケット+スイーツ角打ちイベント",
       "venue": "レインボー広場",
       "area": "八幡東区",
@@ -290,19 +277,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
     },
     {
-      "title": "キッズメディカルフィットネス無料体験会",
-      "venue": "桃園武道場",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-14",
-      "end_date": "2026-12-21",
-      "date_note": "12/14・12/21の2回",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学生対象・理学療法士と動く運動教室の無料体験",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
-    },
-    {
       "title": "さわやかシルバーグラウンドゴルフ大会",
       "venue": "穴生ドーム",
       "area": "八幡西区",
@@ -366,19 +340,6 @@
       "family_friendly": true,
       "summary": "約30万球のイルミネーション・点灯式",
       "source_url": "https://kitaq.media/145833/"
-    },
-    {
-      "title": "キボリノコンノの絵本の世界展",
-      "venue": "旧安川邸",
-      "area": "戸畑区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-18",
-      "end_date": "2026-12-21",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "木彫り作品と絵本制作の舞台裏展",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
     },
     {
       "title": "黒崎駅前周辺イルミネーション(WEST LIGHT STORY)",
@@ -1115,11 +1076,11 @@
       "schedule_type": "dated",
       "start_date": "2026-12-12",
       "end_date": "2027-01-24",
-      "date_note": null,
+      "date_note": "記事には「期間は1月24日まで」とのみ記載。開始日は記事になく在庫の値を採用",
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "普段非公開の近代建築を案内付きで巡るツアー",
-      "source_url": "https://shimonoseki.goguynet.jp/2026/11/26/kanmon-architecture-fes/"
+      "source_url": "https://kitaq.media/148120/"
     },
     {
       "title": "若松北海岸周遊レンタサイクル",
@@ -2352,7 +2313,7 @@
       "end_date": "2026-12-26",
       "date_note": "終了間近",
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "ギャラリーのグループ展",
       "source_url": "https://artne.jp/event"
     },
@@ -2417,7 +2378,7 @@
       "end_date": "2027-02-14",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "現代美術家・木浦奈津子の個展",
       "source_url": "https://artne.jp/event"
     },
@@ -2599,7 +2560,7 @@
       "end_date": "2027-03-07",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "常設コレクションの第4期展示",
       "source_url": "https://artne.jp/event"
     },
@@ -2615,6 +2576,45 @@
       "family_friendly": true,
       "summary": "シルバニアファミリー40周年記念展",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "東北・北海道味めぐり",
+      "venue": "小倉井筒屋 本館8階催場",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-20",
+      "end_date": "2026-12-25",
+      "date_note": "記事は「期間は12月25日までと記載」。開始日の記載は無く、記事公開日(12月20日時点で開催中)を下限として採用",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "東北・北海道の物産40店が集結",
+      "source_url": "https://kitaq.media/148005/"
+    },
+    {
+      "title": "令和9年 北九州市消防出初式",
+      "venue": "北九州国際会議場(小倉駅北側)",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "年頭恒例の消防出初式",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
+    },
+    {
+      "title": "海響館と学ぶ「食べながら魚の骨をとってみよう」",
+      "venue": "唐戸市場2階 魚食普及センター",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2027-01-31",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "魚の骨取り体験教室(要抽選応募)",
+      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
     }
   ]
 }
