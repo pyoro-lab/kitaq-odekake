@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-22",
+  "updated_at": "2026-12-23",
   "title": "北九州おでかけ情報まとめ",
-  "count": 201,
+  "count": 203,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -901,19 +901,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatanishi.html"
     },
     {
-      "title": "トヨタヴェルブリッツ対栃木ホンダヒート(ジャパンラグビーリーグワン2026-27)",
-      "venue": "ミクニワールドスタジアム北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2027-01-09",
-      "end_date": "2027-01-09",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "ラグビー公式戦、先着8000名に限定シャツ進呈",
-      "source_url": "https://www.city.kitakyushu.lg.jp/contents/p016_00005.html"
-    },
-    {
       "title": "わっしょいうまかもん九州フェス",
       "venue": "浅野町緑地",
       "area": "小倉北区",
@@ -924,7 +911,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "九州の人気グルメが集まる物産フェス",
-      "source_url": "https://www.city.kitakyushu.lg.jp/contents/p016_00005.html"
+      "source_url": "https://kitaq.media/147861/"
     },
     {
       "title": "御船花火大会(熊本応援花火プロジェクト)",
@@ -1145,19 +1132,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "留学生との交流会",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "門司港美術工芸研究所展",
-      "venue": "旧門司税関(門司港レトロ地区)",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-22",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "門司港美術工芸研究所展",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
@@ -2383,19 +2357,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "京都・関西おみやげ市",
-      "venue": "サニーサイドモール小倉(1階 赤エスカレーター横広場)",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-17",
-      "end_date": "2026-12-22",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "京都・関西の銘菓や名産品を販売する物産展",
-      "source_url": "https://kitaq.media/147794/"
-    },
-    {
       "title": "KARATO CHRISTMAS MARKET 2026",
       "venue": "下関市役所前 芝生広場",
       "area": "下関市",
@@ -2508,7 +2469,7 @@
       "end_date": "2027-01-24",
       "date_note": "タイトル後半が記事内で途切れている",
       "date_confidence": "estimated",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "劇団の10周年記念公演",
       "source_url": "https://riverwalk.co.jp/event/"
     },
@@ -2615,6 +2576,71 @@
       "family_friendly": true,
       "summary": "魚の骨取り体験教室(要抽選応募)",
       "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
+    },
+    {
+      "title": "到津の森のお正月",
+      "venue": "到津の森公園",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "羊メモ帳プレゼントや記念撮影、正月遊び",
+      "source_url": "https://www.city.kitakyushu.lg.jp/contents/v04700404.html"
+    },
+    {
+      "title": "到津の日(入園料無料)",
+      "venue": "到津の森公園",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "語呂合わせで入園料無料の日",
+      "source_url": "https://www.city.kitakyushu.lg.jp/contents/v04700404.html"
+    },
+    {
+      "title": "出張カキ小屋 牡蠣奉行",
+      "venue": "魚町みらい広場",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-21",
+      "end_date": "2027-01-17",
+      "date_note": "記事掲載2026-12-21時点で開催中、2027年1月17日まで",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "宮城県産牡蠣の炭火焼きセルフBBQ",
+      "source_url": "https://kitaq.media/148155/"
+    },
+    {
+      "title": "mao spice(マオスパイス)オープン",
+      "venue": "旦過市場いちばん館1階",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-11-24",
+      "end_date": "2026-12-24",
+      "date_note": "11月24日オープン",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "黒毛和牛ビーフカレーなどのカレー専門店",
+      "source_url": "https://kitaq.media/148274/"
+    },
+    {
+      "title": "トヨタヴェルブリッツ対栃木ホンダヒート(ジャパンラグビーリーグワン2026-27)",
+      "venue": "ミクニワールドスタジアム北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ラグビー公式戦、先着8000名に限定シャツ進呈",
+      "source_url": "https://kitaq.media/147861/"
     }
   ]
 }
