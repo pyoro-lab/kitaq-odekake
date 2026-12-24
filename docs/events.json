@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "title": "北九州おでかけ情報まとめ",
-  "count": 190,
+  "count": 186,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -589,19 +589,6 @@
       "source_url": "https://kitaq.media/146190/"
     },
     {
-      "title": "森のカルチャー教室（しめ縄作り）",
-      "venue": "皿倉山ビジターセンター",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-24",
-      "end_date": "2026-12-24",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "しめ縄作りの体験教室",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
-    },
-    {
       "title": "九州交響楽団ニューイヤーコンサート",
       "venue": "J:COM北九州芸術劇場（リバーウォーク北九州6階）",
       "area": "小倉北区",
@@ -927,19 +914,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "旦過市場いちばん館 オープン",
-      "venue": "旦過市場いちばん館",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-24",
-      "date_note": "11月24日オープン(21区画)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "旦過市場の新商業施設オープン",
-      "source_url": "https://kitaq.media/146745/"
-    },
-    {
       "title": "海峡クリスマス",
       "venue": "リゾナーレ下関",
       "area": "下関市",
@@ -1015,19 +989,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "櫓山荘子ども俳句大会 入賞作品",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "留学生との交流会",
-      "venue": "三郎丸市民センター",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-16",
-      "end_date": "2026-12-24",
-      "date_note": "12月16日・24日開催",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "留学生との交流会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
@@ -2394,19 +2355,6 @@
       "family_friendly": true,
       "summary": "宮城県産牡蠣の炭火焼きセルフBBQ",
       "source_url": "https://kitaq.media/148155/"
-    },
-    {
-      "title": "mao spice(マオスパイス)オープン",
-      "venue": "旦過市場いちばん館1階",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-24",
-      "end_date": "2026-12-24",
-      "date_note": "11月24日オープン",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "黒毛和牛ビーフカレーなどのカレー専門店",
-      "source_url": "https://kitaq.media/148274/"
     },
     {
       "title": "トヨタヴェルブリッツ対栃木ホンダヒート(ジャパンラグビーリーグワン2026-27)",
