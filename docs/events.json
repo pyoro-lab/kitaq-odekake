@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "title": "北九州おでかけ情報まとめ",
-  "count": 186,
+  "count": 224,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -30,17 +30,17 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
     },
     {
-      "title": "よく見るおえかき体験講座(12月)",
-      "venue": "タカミヤ環境ミュージアム",
-      "area": null,
+      "title": "KOKURA CHRISTMAS MARKET & CASTLE 2026「AFTER CHRISTMAS」",
+      "venue": "北九州市役所北口広場・紫川親水広場",
+      "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-25",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-26",
       "date_note": null,
       "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "よく見るおえかき体験講座(12",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
+      "summary": "クリスマス翌日の特別市・音楽イベント",
+      "source_url": "https://kitaq.media/148421/"
     },
     {
       "title": "「もりのいえ」親子宿泊",
@@ -134,17 +134,17 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/study.html"
     },
     {
-      "title": "紫川ナイトスペクタクル",
-      "venue": "紫川親水広場",
-      "area": "小倉北区",
+      "title": "工作体験＆皿回しに挑戦",
+      "venue": "北九州市立子どもの館",
+      "area": "八幡西区",
       "schedule_type": "dated",
-      "start_date": "2026-11-20",
-      "end_date": "2026-12-25",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
       "date_note": null,
       "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "紫川で楽しむ光と音の夜間ショー",
-      "source_url": "https://kitaq.media/146395/"
+      "summary": "皿回し・折り紙・干支工作の体験",
+      "source_url": "https://kitaq.media/148455/"
     },
     {
       "title": "冬の皿倉テラス イルミネーション",
@@ -160,6 +160,32 @@
       "source_url": "https://kitaq.media/145396/"
     },
     {
+      "title": "冬のワークショップ(門松作り・ポーセリンアート・凧作り)",
+      "venue": "ソラランド平尾台",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "お正月飾りや凧を手作りする体験",
+      "source_url": "https://kitaq.media/148448/"
+    },
+    {
+      "title": "親子で雪合戦",
+      "venue": "子育てふれあい交流プラザ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-25",
+      "end_date": "2026-12-27",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ふわふわボールを使った室内雪合戦(未就学児と保護者)",
+      "source_url": "https://kitaq.media/148461/"
+    },
+    {
       "title": "園内ガイドツアー",
       "venue": "響灘ビオトープ",
       "area": "若松区",
@@ -173,17 +199,43 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261015/infostation/event.html"
     },
     {
-      "title": "クリスマススタンプラリー",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
+      "title": "KAGAYA作品パネル展『銀河鉄道の夜』",
+      "venue": "スペースLABO",
+      "area": "八幡東区",
       "schedule_type": "dated",
-      "start_date": "2026-11-20",
-      "end_date": "2026-12-25",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-28",
+      "date_note": "12月28日まで(開始日明記なし)",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "星空アーティストのイラスト・写真パネル展",
+      "source_url": "https://kitaq.media/148467/"
+    },
+    {
+      "title": "こどもの忘年会",
+      "venue": "花農丘公園（北九州市立総合農事センター）",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-26",
+      "end_date": "2026-12-27",
       "date_note": null,
       "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "クリスマス期間のスタンプラリー",
-      "source_url": "https://riverwalk.co.jp/event/"
+      "summary": "ワークショップや縁日・グルメが楽しめる忘年会",
+      "source_url": "https://kitaq.media/148431/"
+    },
+    {
+      "title": "コールマイン未来構想Ⅲ「川俣正コールマイン田川」再考／再興",
+      "venue": "田川市美術館",
+      "area": null,
+      "schedule_type": "dated",
+      "start_date": "2026-12-23",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "炭鉱をテーマにした現代美術展",
+      "source_url": "https://artne.jp/event"
     },
     {
       "title": "新門司港〜大阪南港フェリーモニターツアー",
@@ -212,6 +264,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
+      "title": "櫓山荘子ども俳句大会の入賞作品展示",
+      "venue": "福岡ひびき信用金庫本店",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-04",
+      "end_date": "2027-01-29",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "子ども俳句大会の入賞作品展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "木屋瀬いろは歌留多大会",
       "venue": "長崎街道木屋瀬宿記念館こやのせ座",
       "area": "八幡西区",
@@ -223,6 +288,19 @@
       "family_friendly": true,
       "summary": "親子で参加できる歌留多トーナメント",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/ward/yahatanishi.html"
+    },
+    {
+      "title": "シャドーボックスの世界展",
+      "venue": "旧安川邸",
+      "area": "戸畑区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-06",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "変わり羽子板などシャドーボックス展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "さわやかシルバーグラウンドゴルフ大会",
@@ -238,17 +316,17 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261101/infostation/sports.html"
     },
     {
-      "title": "#WEST LIGHT STORY デジタルスタンプラリー",
-      "venue": "八幡西区内イルミネーション全10スポット",
-      "area": "八幡西区",
+      "title": "ふたつの邸宅まとめてルームツアー",
+      "venue": "旧安川邸・旧松本家住宅",
+      "area": "戸畑区",
       "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2027-02-15",
-      "date_note": "2月15日まで開催",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "イルミネーション巡りのデジタルスタンプラリー",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/ward/yahatanishi.html"
+      "family_friendly": null,
+      "summary": "ガイド付きで2邸宅を巡るツアー",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "からぴちエクスプレス～山陽新幹線に乗って！～",
@@ -264,17 +342,17 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "クリスマスゲートパークin福岡大名ガーデンシティ",
-      "venue": "福岡大名ガーデンシティ",
-      "area": "福岡市",
+      "title": "新たな年明けの花たち展",
+      "venue": "旧安川邸",
+      "area": "戸畑区",
       "schedule_type": "dated",
-      "start_date": "2026-11-13",
-      "end_date": "2026-12-25",
-      "date_note": "終了間近",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-18",
+      "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "クリスマスをテーマにしたパーク企画",
-      "source_url": "https://artne.jp/event"
+      "family_friendly": null,
+      "summary": "年明けの花をテーマにした展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "イルミネーション2026 門司港レトロ浪漫灯彩",
@@ -327,6 +405,19 @@
       "family_friendly": false,
       "summary": "1999年をテーマにした企画展",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "SONIDORI写真展",
+      "venue": "響灘ビオトープ",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "野鳥・カワセミの写真コンテスト入賞作品展",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "黒崎駅前周辺イルミネーション(WEST LIGHT STORY)",
@@ -420,6 +511,19 @@
       "source_url": "https://artne.jp/event"
     },
     {
+      "title": "骨董市&手作りフェア",
+      "venue": "総合農事センター",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "骨董品・手作り雑貨の販売イベント",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "シュガーロード周遊デジタルスタンプラリー",
       "venue": null,
       "area": null,
@@ -472,19 +576,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/260901/infostation/sports.html"
     },
     {
-      "title": "「海響館 de クリスマス」",
-      "venue": "海響館",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-11-14",
-      "end_date": "2026-12-25",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "クリスマス装飾とサンタダイバーの館内イベント",
-      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
-    },
-    {
       "title": "花ざかりの君たちへ展",
       "venue": "漫画ミュージアム",
       "area": "小倉北区",
@@ -496,32 +587,6 @@
       "family_friendly": true,
       "summary": "原画230点以上の展示とグッズ販売",
       "source_url": "https://artne.jp/event"
-    },
-    {
-      "title": "【2026年】リバーウォークのクリスマス！",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-03",
-      "end_date": "2026-12-25",
-      "date_note": "クリスマスツリーは12月25日まで、イルミネーション全体は来年2月28日まで",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "館内のクリスマス装飾イベント",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
-      "title": "アクアビクス",
-      "venue": "新門司温水プール",
-      "area": "門司区",
-      "schedule_type": "recurring",
-      "start_date": null,
-      "end_date": "2026-12-25",
-      "date_note": "10/9〜12/25の毎週金曜(全11回)",
-      "date_confidence": "estimated",
-      "family_friendly": false,
-      "summary": "18歳以上対象の水中運動教室",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/260901/ward/moji.html"
     },
     {
       "title": "スペースLABO ANNEX 科学クラブ 初級コース",
@@ -599,19 +664,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "小学生以上対象のニューイヤーコンサート",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
-    },
-    {
-      "title": "室内講座「恐竜すす払い」",
-      "venue": "いのちのたび博物館",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学4年生以上対象の恐竜標本お手入れ体験",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/goout.html"
     },
     {
@@ -706,6 +758,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/kokuraminami.html"
     },
     {
+      "title": "鏡開き",
+      "venue": "総合農事センター",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "お笑いライブ・餅つき・たき火体験",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "プラネタリウム「おまえ うまそうだな」",
       "venue": "スペースLABO",
       "area": "八幡東区",
@@ -717,19 +782,6 @@
       "family_friendly": true,
       "summary": "絵本作家・宮西達也の人気絵本のプラネタリウム作品",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html"
-    },
-    {
-      "title": "北九州オープントップバス クリスマスプレゼント企画",
-      "venue": "北九州オープントップバス",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-11",
-      "end_date": "2026-12-25",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小学生以下乗車無料のXmas企画",
-      "source_url": "https://kitaq.media/146979/"
     },
     {
       "title": "プラネタリウム「銀河鉄道の夜」",
@@ -808,6 +860,32 @@
       "family_friendly": true,
       "summary": "WEST LIGHT STORYの一環のイルミネーション点灯",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatanishi.html"
+    },
+    {
+      "title": "手話による読み聞かせ",
+      "venue": "子ども図書館・小倉南図書館",
+      "area": "小倉北区",
+      "schedule_type": "recurring",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "子ども図書館=1/10,24,2/14/小倉南図書館=1/17",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "聴覚障害のある乳幼児と家族向け読み聞かせ",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "小倉十日ゑびす祭「宝恵（ほえ）かご道中」",
+      "venue": "小倉都心部",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "芸者姿の女性たちが練り歩く商売繁盛祈願",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "わっしょいうまかもん九州フェス",
@@ -914,17 +992,17 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "海峡クリスマス",
-      "venue": "リゾナーレ下関",
-      "area": "下関市",
+      "title": "漫画読書会",
+      "venue": "漫画ミュージアム",
+      "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-25",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-15",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "宿泊者限定、イルミネーションとプロジェクションマッピングのクリスマス企画",
-      "source_url": "https://shimonoseki.goguynet.jp/2026/11/25/kaikyo-christmas/"
+      "family_friendly": false,
+      "summary": "推しマンガを紹介する読書会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "チャチャタウン小倉 Rody装飾イベント",
@@ -953,6 +1031,19 @@
       "source_url": "https://kitaq.media/148120/"
     },
     {
+      "title": "漫画スクール",
+      "venue": "漫画ミュージアム",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-21",
+      "date_note": "2/6ゆるキャラ回・2/21背景の描き方回",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小学3年生以上対象のマンガ描画教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "若松北海岸周遊レンタサイクル",
       "venue": "グリーンパーク",
       "area": null,
@@ -963,19 +1054,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "若松北海岸周遊レンタサイクル",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "ふたつの邸宅まとめてルームツアー",
-      "venue": "旧安川邸・旧松本家住宅",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-09",
-      "end_date": "2026-12-25",
-      "date_note": "12月9日・25日開催",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "ふたつの邸宅まとめてルームツア",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
@@ -1122,6 +1200,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
     },
     {
+      "title": "アルバラン先生トーク&サイン会",
+      "venue": "漫画ミュージアム",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-23",
+      "end_date": "2027-02-23",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "スペイン人漫画家のトーク・サイン会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "出光美術館名品展 出光佐三のこころ",
       "venue": "大分県立美術館(OPAM)",
       "area": "大分市",
@@ -1159,6 +1250,19 @@
       "family_friendly": true,
       "summary": "昭和の暮らしとおもちゃの大博覧会",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "収蔵品展 杉田久女没後80年",
+      "venue": "文学館",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-16",
+      "end_date": "2027-03-28",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "北九州ゆかりの俳人・杉田久女をしのぶ展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "上野昌子個展「Our Days―ぼくらの日々」",
@@ -1330,6 +1434,19 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
+      "title": "自転車運転免許講習会",
+      "venue": "交通公園",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-16",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小学生以上対象の自転車免許講習",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "佐賀大学美術館企画展 東島毅 絵画は通り過ぎる場所となる",
       "venue": "佐賀大学美術館",
       "area": "佐賀市",
@@ -1343,6 +1460,32 @@
       "source_url": "https://artne.jp/event"
     },
     {
+      "title": "本の交換会",
+      "venue": "旧百三十銀行ギャラリー",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-16",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "持ち寄った本を交換できるイベント",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "冬の企画展「もふっと！いきもの展」",
+      "venue": "北九州市ほたる館",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-16",
+      "end_date": "2027-03-22",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "毛にまつわる生き物の生体・標本展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "月に一度のAfternoon Live♪",
       "venue": "旧安川邸",
       "area": "戸畑区",
@@ -1354,6 +1497,19 @@
       "family_friendly": null,
       "summary": "ピアノとバイオリンの演奏会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
+    },
+    {
+      "title": "あったか洞窟で生き物探し",
+      "venue": "平尾台自然観察センター",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-17",
+      "end_date": "2027-01-17",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "牡鹿鍾乳洞で生き物を観察",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "ROCK★ON！！Japan Collection",
@@ -1432,6 +1588,19 @@
       "family_friendly": false,
       "summary": "美術展",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "ミニ洞窟探検と風穴巡り",
+      "venue": "平尾台自然観察センター",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小さな鍾乳洞と風穴を巡る探検",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "響灘ビオトープカレンダーをプレゼント",
@@ -1577,6 +1746,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
     },
     {
+      "title": "大人の科学教室「遺伝物質DNAを取り出そう」",
+      "venue": "スペースLABO ANNEX",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "中学生以上対象のDNA抽出実験教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
       "title": "ステンドグラス作家の合同展示会",
       "venue": "美術館黒崎市民ギャラリー",
       "area": "八幡西区",
@@ -1600,19 +1782,6 @@
       "date_confidence": "exact",
       "family_friendly": null,
       "summary": "4人の作家による創作展",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
-    },
-    {
-      "title": "親子で雪合戦",
-      "venue": "子育てふれあい交流プラザ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-27",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "ふわふわボールを使った室内雪合戦(未就学児と保護者)",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
@@ -2006,30 +2175,30 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/contents/p265_00004.html"
     },
     {
-      "title": "手作り灯籠フォトスポット",
-      "venue": "船場広場",
-      "area": "小倉北区",
+      "title": "ジュニア科学教室「手づくりコイルスピーカー」",
+      "venue": "スペースLABO ANNEX",
+      "area": "八幡東区",
       "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2026-12-25",
-      "date_note": "12月25日まで(開始日は記事公開日で代用)",
-      "date_confidence": "estimated",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_note": null,
+      "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "竹あかりの手作り灯籠が灯る写真スポット",
-      "source_url": "https://kitaq.media/147665/"
+      "summary": "小4〜6年生対象の電磁石・音の実験教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
-      "title": "サステナブルなクリスマスツリー(折尾駅)",
-      "venue": "JR折尾駅",
+      "title": "国府弘子アコースティックトリオ with 小野リサ",
+      "venue": "黒崎ひびしんホール",
       "area": "八幡西区",
       "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-25",
-      "date_note": "12月25日にセカンドオーナー引き継ぎ会、開始日は記事公開日の少し前で推定",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "忘れ物と不用品で作ったクリスマスツリー展示と譲渡会",
-      "source_url": "https://kitaq.media/147725/"
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "ジャズピアニストとボーカルのコンサート",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "セレクション展2026",
@@ -2058,17 +2227,69 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "ポケモンしんかラリー",
-      "venue": "イオンモール八幡東",
+      "title": "「星と、ひとくち。」スペースLABOのカクテルナイト",
+      "venue": "スペースLABO",
       "area": "八幡東区",
       "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-25",
-      "date_note": "開催中(開始日は記事に明記なし、12月25日まで)",
-      "date_confidence": "estimated",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-06",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "20歳以上対象のカクテル付きプラネタリウム鑑賞",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "家族みんなでだんらんラン！",
+      "venue": "かぐめよし少年自然の家",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-06",
+      "end_date": "2027-02-07",
+      "date_note": null,
+      "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "館内を巡るポケモンのデジタルスタンプラリー",
-      "source_url": "https://kitaq.media/147720/"
+      "summary": "薪ストーブを囲む1泊2日の家族宿泊体験",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "春の家族で陶芸教室",
+      "venue": "夜宮青少年センター",
+      "area": "戸畑区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-14",
+      "end_date": "2027-02-28",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "小学生と保護者でカップを作る陶芸教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "人形浄瑠璃「文楽」",
+      "venue": "戸畑市民会館(ウェルとばた3階)",
+      "area": "戸畑区",
+      "schedule_type": "dated",
+      "start_date": "2027-03-10",
+      "end_date": "2027-03-10",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "昼夜総入れ替え制の文楽公演・親子ペア招待枠あり",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "ちょっとおしゃれなコンサート",
+      "venue": "黒崎ひびしんホール",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2027-03-28",
+      "end_date": "2027-03-28",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "北九州出身ピアニストによるコンサート",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "新春！あったかグルメと日本酒フェス",
@@ -2097,19 +2318,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "KARATO CHRISTMAS MARKET 2026",
-      "venue": "下関市役所前 芝生広場",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-25",
-      "date_note": "マーケット開催は12/19・20・25の3日間(15:00-21:00)、会場イルミネーションは12/19~25毎日点灯",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "下関市役所前でクリスマスマーケット、19・20・25日開催",
-      "source_url": "https://shimonoseki.goguynet.jp/2026/12/15/karato-christmas-market/"
-    },
-    {
       "title": "〈生活の木〉1月ワークショップ",
       "venue": "小倉店本館6階 生活の木",
       "area": "小倉北区",
@@ -2136,17 +2344,30 @@
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
-      "title": "NiziUと巡る、光の物語(コラボツリー・フォトパネル)",
-      "venue": "小倉駅周辺(アミュプラザ小倉・ビエラ小倉ほか)",
+      "title": "山田緑地節分祭り",
+      "venue": "山田緑地",
       "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-25",
-      "date_note": "施設ごとに設置期間が異なる(アミュプラザ3F12/18-25、KOKURA DANCE STATION12/18-20、ビエラ小倉12/21-25)",
-      "date_confidence": "estimated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
       "family_friendly": true,
-      "summary": "NiziU公演に合わせた駅周辺のコラボツリー・フォトパネル",
-      "source_url": "https://kitaq.media/147991/"
+      "summary": "鬼ごっこと豆まき",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "小倉古着ビンテージマーケット",
+      "venue": "山田緑地",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "古着・ビンテージ品のマーケット",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
     },
     {
       "title": "からぴちパラダイス ARENA TOUR 2026 〜シンフォニーエクスプレス〜",
@@ -2175,17 +2396,95 @@
       "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
-      "title": "SHOW-WA 4thSINGLE「モロッコまで」リリースイベント",
-      "venue": "リバーウォーク北九州",
+      "title": "両生類産卵祭り いきものたちの春じたく",
+      "venue": "山田緑地",
       "area": "小倉北区",
       "schedule_type": "dated",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
+      "start_date": "2027-02-01",
+      "end_date": "2027-03-31",
+      "date_note": "2/27-28はかえると森のマルシェも開催",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "両生類の卵展示・クイズラリー・ワークショップ",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "よく見るおえかき体験講座(1月)",
+      "venue": "タカミヤ環境ミュージアム",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-15",
+      "end_date": "2027-01-22",
       "date_note": null,
-      "date_confidence": "estimated",
-      "family_friendly": false,
-      "summary": "CDリリース記念イベント",
-      "source_url": "https://riverwalk.co.jp/event/"
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "水彩画初心者向け体験講座",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "親子リズム体操",
+      "venue": "子どもの館",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-18",
+      "end_date": "2027-01-18",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "1歳児と保護者の音楽体操",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "赤ちゃん同窓会(子どもの館)",
+      "venue": "子どもの館",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "同時期生まれの乳児と保護者の交流会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "わらべフェスタ",
+      "venue": "子育てふれあい交流プラザ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-03",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "だるま落とし・福笑い・羽根つき",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "パパママ救急教室",
+      "venue": "子育てふれあい交流プラザ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-20",
+      "end_date": "2027-01-20",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "子どもの応急手当・心肺蘇生法を学ぶ教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "赤ちゃん同窓会(子育てふれあい交流プラザ)",
+      "venue": "子育てふれあい交流プラザ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "同時期生まれの乳児と保護者の交流会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
     },
     {
       "title": "Qの森 1月の読み聞かせ テーマ～「ゆめ」～",
@@ -2211,7 +2510,7 @@
       "date_confidence": "estimated",
       "family_friendly": false,
       "summary": "劇団の10周年記念公演",
-      "source_url": "https://riverwalk.co.jp/event/"
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
       "title": "北九州空港「ハッピー＆チャーミー」フォトスポット",
@@ -2292,19 +2591,6 @@
       "source_url": "https://artne.jp/event"
     },
     {
-      "title": "東北・北海道味めぐり",
-      "venue": "小倉井筒屋 本館8階催場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-20",
-      "end_date": "2026-12-25",
-      "date_note": "記事は「期間は12月25日までと記載」。開始日の記載は無く、記事公開日(12月20日時点で開催中)を下限として採用",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "東北・北海道の物産40店が集結",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
       "title": "海響館と学ぶ「食べながら魚の骨をとってみよう」",
       "venue": "唐戸市場2階 魚食普及センター",
       "area": "下関市",
@@ -2328,7 +2614,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "羊メモ帳プレゼントや記念撮影、正月遊び",
-      "source_url": "https://www.city.kitakyushu.lg.jp/contents/v04700404.html"
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
     },
     {
       "title": "到津の日(入園料無料)",
@@ -2341,7 +2627,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "語呂合わせで入園料無料の日",
-      "source_url": "https://www.city.kitakyushu.lg.jp/contents/v04700404.html"
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
     },
     {
       "title": "出張カキ小屋 牡蠣奉行",
@@ -2368,19 +2654,6 @@
       "family_friendly": true,
       "summary": "ラグビー公式戦、先着8000名に限定シャツ進呈",
       "source_url": "https://kitaq.media/147861/"
-    },
-    {
-      "title": "折尾駅前「小さなクリスマスマルシェ」",
-      "venue": "折尾駅前(北側駅前広場・高架下)",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-25",
-      "end_date": "2026-12-25",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "駅前でグルメ&音楽ライブを楽しむマルシェ",
-      "source_url": "https://kitaq.media/148444/"
     },
     {
       "title": "あそべる宇宙博スペパ！",
@@ -2419,7 +2692,228 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "年頭恒例の消防出初式",
-      "source_url": "https://hello-kitakyushu.or.jp/event/"
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+    },
+    {
+      "title": "冬景色「フユボタンとハボタン展」",
+      "venue": "白野江植物公園",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-02-28",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "フユボタン・ハボタンの展示",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "ライトアップ「月あかりのフユボタン」",
+      "venue": "白野江植物公園",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-22",
+      "end_date": "2027-02-21",
+      "date_note": "1/22-24,2/19-21のみ19時まで延長",
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "フユボタンの夜間ライトアップ",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "カレンデュラとアロマのハンド&リップクリーム作り",
+      "venue": "グリーンパーク",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ハンド・リップクリーム手作り教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "冬色ドライフラワーのファブリックボード作り",
+      "venue": "グリーンパーク",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ドライフラワーの手芸教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "スプリングコンサート",
+      "venue": "こども文化会館",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "少年少女合唱団による合唱コンサート",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+    },
+    {
+      "title": "親と子のふれあい講座「いのちのたび博物館で学ぼう」",
+      "venue": "いのちのたび博物館",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-21",
+      "end_date": "2027-02-21",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ひとり親家庭対象の博物館見学会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/child.html"
+    },
+    {
+      "title": "新春万福「福まねきの湯」",
+      "venue": "新門司老人福祉センター「まつがえ荘」",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-10",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "入館無料開放の日帰り入浴イベント",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/kokuraminami.html"
+    },
+    {
+      "title": "区民文化祭（音楽）",
+      "venue": "ムーブ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "区民によるクラシックコンサート",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/kokurakita.html"
+    },
+    {
+      "title": "小倉十日ゑびす祭「小倉ゑびす締め」",
+      "venue": "小倉の商店街一帯",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-10",
+      "end_date": "2027-01-10",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "宝恵かご道中の商売繁盛を祈る祭り",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/kokurakita.html"
+    },
+    {
+      "title": "貴船地域交流センターの地域交流人権フェスティバル",
+      "venue": "貴船地域交流センター",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "市民センター講座生の演芸・作品発表会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/kokuraminami.html"
+    },
+    {
+      "title": "葦平忌",
+      "venue": "若松市民会館",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "火野葦平をしのぶ尺八・五平太ばやし奉納",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/wakamatsu.html"
+    },
+    {
+      "title": "親子体操教室「コアラくらぶ」",
+      "venue": "レインボープラザ",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-25",
+      "end_date": "2027-01-25",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "未就学児と保護者のリズム体操教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/yahatahigashi.html"
+    },
+    {
+      "title": "五目お手玉大会",
+      "venue": "八幡東体育館",
+      "area": "八幡東区",
+      "schedule_type": "dated",
+      "start_date": "2027-02-07",
+      "end_date": "2027-02-07",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "お手玉で五目並べをするチーム戦",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/yahatahigashi.html"
+    },
+    {
+      "title": "たのしいパンづくり",
+      "venue": "楠橋地域交流センター",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-30",
+      "end_date": "2027-01-30",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "地域交流センターのパン作り体験教室",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/yahatanishi.html"
+    },
+    {
+      "title": "#WEST LIGHT STORY デジタルスタンプラリー",
+      "venue": "八幡西区内イルミネーション全10スポット",
+      "area": "八幡西区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-01",
+      "end_date": "2027-02-15",
+      "date_note": "2月15日まで開催",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "イルミネーション巡りのデジタルスタンプラリー",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/yahatanishi.html"
+    },
+    {
+      "title": "ウェルカムコンサート",
+      "venue": "ウェルとばた 2階交流プラザ",
+      "area": "戸畑区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-14",
+      "end_date": "2027-01-14",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "クラリネットとピアノのミニコンサート",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/tobata.html"
+    },
+    {
+      "title": "新春歌まつり",
+      "venue": "戸畑市民会館大ホール",
+      "area": "戸畑区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-24",
+      "end_date": "2027-01-24",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "カラオケ団体による新春の発表会",
+      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/tobata.html"
     }
   ]
 }
