@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-26",
+  "updated_at": "2026-12-27",
   "title": "北九州おでかけ情報まとめ",
-  "count": 224,
+  "count": 226,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -28,19 +28,6 @@
       "family_friendly": true,
       "summary": "こどもシアター(1月)",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
-    },
-    {
-      "title": "KOKURA CHRISTMAS MARKET & CASTLE 2026「AFTER CHRISTMAS」",
-      "venue": "北九州市役所北口広場・紫川親水広場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "クリスマス翌日の特別市・音楽イベント",
-      "source_url": "https://kitaq.media/148421/"
     },
     {
       "title": "「もりのいえ」親子宿泊",
@@ -249,19 +236,6 @@
       "family_friendly": true,
       "summary": "フェリーで大阪南港を往復するモニターツアー",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
-    },
-    {
-      "title": "キッズ・デー ミュージアムコンサート",
-      "venue": "北九州市立美術館",
-      "area": "戸畑区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "打楽器ユニット「マスケウィズ」の子ども向けコンサート",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
     },
     {
       "title": "櫓山荘子ども俳句大会の入賞作品展示",
@@ -810,19 +784,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/infostation/sports.html"
     },
     {
-      "title": "手打ちそば作り体験",
-      "venue": "楠橋地域交流センター",
-      "area": "八幡西区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "手打ちそば作りと試食の体験",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatanishi.html"
-    },
-    {
       "title": "儒学者軸装展",
       "venue": "黒崎歴史ふれあい館",
       "area": "八幡西区",
@@ -940,19 +901,6 @@
       "source_url": "https://kitaq.media/146036/"
     },
     {
-      "title": "Qの森 12月の読み聞かせ テーマ～「クリスマス」～",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-05",
-      "end_date": "2026-12-26",
-      "date_note": "期間中に複数回実施(テーマ:クリスマス)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "子ども向け読み聞かせ(テーマ:クリスマス)",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "旅する光の切り絵展",
       "venue": "JR九州ホール（JR博多シティ9F）",
       "area": "福岡市",
@@ -1067,19 +1015,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "櫓山荘子ども俳句大会 入賞作品",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "高齢者運転シミュレーター体験教室",
-      "venue": "交通公園",
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-12-19",
-      "end_date": "2026-12-26",
-      "date_note": "12月19日・26日開催",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "高齢者運転シミュレーター体験教",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
     },
     {
@@ -1382,19 +1317,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
     },
     {
-      "title": "おもちゃの病院",
-      "venue": "タカミヤ環境ミュージアム",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "簡単なおもちゃの修理(1家族1点)",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
-    },
-    {
       "title": "さわやか健康清掃登山",
       "venue": "皿倉山ビジターセンター",
       "area": "八幡東区",
@@ -1419,19 +1341,6 @@
       "family_friendly": null,
       "summary": "帆柱四山を歩く健康登山イベント",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
-    },
-    {
-      "title": "小倉クリスマスマーケット＆キャッスル",
-      "venue": "紫川周辺",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-11-20",
-      "end_date": "2026-12-26",
-      "date_note": "本文に開始日の明記なし。今年は会期が1日延び12月26日まで(既存記録の開始日11/20を継続)",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "小倉のクリスマスマーケットと点灯式",
-      "source_url": "https://riverwalk.co.jp/event/"
     },
     {
       "title": "自転車運転免許講習会",
@@ -1510,19 +1419,6 @@
       "family_friendly": true,
       "summary": "牡鹿鍾乳洞で生き物を観察",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
-    },
-    {
-      "title": "ROCK★ON！！Japan Collection",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-26",
-      "date_note": "14:00〜",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "館内ステージでの特別企画ライブ",
-      "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
       "title": "チャチャオールスターズ",
@@ -2175,6 +2071,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/contents/p265_00004.html"
     },
     {
+      "title": "わくわく食育・健康ひろば2026",
+      "venue": "曽根出張所",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-21",
+      "end_date": "2027-01-21",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "野菜摂取量チェックや血管年齢測定ができる無料の体験イベント",
+      "source_url": "https://www.city.kitakyushu.lg.jp/kokuraminami/vw3300013.html"
+    },
+    {
       "title": "ジュニア科学教室「手づくりコイルスピーカー」",
       "venue": "スペースLABO ANNEX",
       "area": "八幡東区",
@@ -2199,19 +2108,6 @@
       "family_friendly": false,
       "summary": "ジャズピアニストとボーカルのコンサート",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
-    },
-    {
-      "title": "セレクション展2026",
-      "venue": "EUREKA",
-      "area": "福岡市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-18",
-      "end_date": "2026-12-26",
-      "date_note": "終了間近",
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "ギャラリーのグループ展",
-      "source_url": "https://artne.jp/event"
     },
     {
       "title": "菅原道真公1125年 太宰府天満宮式年大祭記念 神戸智行―千年を描く―",
@@ -2389,7 +2285,7 @@
       "schedule_type": "dated",
       "start_date": "2026-12-27",
       "end_date": "2026-12-27",
-      "date_note": null,
+      "date_note": "14:00〜、16:00〜",
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "ダンススタジオの発表ステージ",
@@ -2510,7 +2406,7 @@
       "date_confidence": "estimated",
       "family_friendly": false,
       "summary": "劇団の10周年記念公演",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+      "source_url": "https://riverwalk.co.jp/event/"
     },
     {
       "title": "北九州空港「ハッピー＆チャーミー」フォトスポット",
@@ -2692,7 +2588,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "年頭恒例の消防出初式",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
       "title": "冬景色「フユボタンとハボタン展」",
@@ -2914,6 +2810,136 @@
       "family_friendly": false,
       "summary": "カラオケ団体による新春の発表会",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/tobata.html"
+    },
+    {
+      "title": "おいしいDAYS",
+      "venue": "サンリブシティ小倉",
+      "area": "小倉南区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-30",
+      "date_note": "午前10時〜午後5時",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "グルメ・雑貨が集まるマルシェ、年末の手土産探しに",
+      "source_url": "https://kitaq.media/148531/"
+    },
+    {
+      "title": "ホラー迷路",
+      "venue": "イオン若松ショッピングセンター 専門店2階くまざわ書店前",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-27",
+      "end_date": "2027-01-04",
+      "date_note": "開催中(開始日不明)、1月4日まで、午前10時〜午後5時",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "おばけが登場するホラー迷路、3歳以上対象で家族割あり",
+      "source_url": "https://kitaq.media/148451/"
+    },
+    {
+      "title": "2026年大感謝 宝もちまき",
+      "venue": "シーモール下関 2階セントラルコート",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-27",
+      "end_date": "2026-12-27",
+      "date_note": "11時30分開始",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "当たり付きの餅まき、商品券500円がもらえることも",
+      "source_url": "https://shimonoseki.goguynet.jp/2026/12/25/takara-mochimaki/"
+    },
+    {
+      "title": "リバーウォークのお正月！",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "リバーウォーク恒例の正月イベント",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "新春ステージ！神洲太鼓",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "和太鼓の新春ステージパフォーマンス",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "恐竜エサやり体験＆よしもとお笑いライブ",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "恐竜のエサやり体験とよしもと芸人のお笑いライブ",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "新春福矢抽選会",
+      "venue": "リバーウォーク北九州",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "新春恒例の福矢が当たる抽選会",
+      "source_url": "https://riverwalk.co.jp/event/"
+    },
+    {
+      "title": "海響館 de ニューイヤー",
+      "venue": "市立しものせき水族館 海響館",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-26",
+      "end_date": "2027-01-15",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "お正月飾りや縁起の良い生き物展示を楽しめる館内イベント",
+      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
+    },
+    {
+      "title": "干支の交代儀式ダイブ",
+      "venue": "市立しものせき水族館 海響館",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-28",
+      "end_date": "2026-12-28",
+      "date_note": "12:00〜(10分程度)",
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "干支交代を祝うダイバーパフォーマンス",
+      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
+    },
+    {
+      "title": "コールマイン未来構想Ⅲ センセーション！「川俣正コールマイン田川」再考／再興",
+      "venue": "田川市美術館",
+      "area": "田川市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-23",
+      "end_date": "2027-01-31",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "炭鉱をテーマにした現代美術の企画展",
+      "source_url": "https://artne.jp/event"
     }
   ]
 }
