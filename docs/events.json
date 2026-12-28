@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "title": "北九州おでかけ情報まとめ",
-  "count": 213,
+  "count": 211,
   "events": [
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
@@ -145,19 +145,6 @@
       "family_friendly": null,
       "summary": "スタッフ案内のビオトープガイドツアー",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261015/infostation/event.html"
-    },
-    {
-      "title": "KAGAYA作品パネル展『銀河鉄道の夜』",
-      "venue": "スペースLABO",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-28",
-      "date_note": "12月28日まで(開始日明記なし)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "星空アーティストのイラスト・写真パネル展",
-      "source_url": "https://kitaq.media/148467/"
     },
     {
       "title": "コールマイン未来構想Ⅲ「川俣正コールマイン田川」再考／再興",
@@ -433,19 +420,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
-      "title": "シュガーロード周遊デジタルスタンプラリー",
-      "venue": null,
-      "area": null,
-      "schedule_type": "dated",
-      "start_date": "2026-11-08",
-      "end_date": "2026-12-28",
-      "date_note": "開始日は記事に明記なし(現在開催中、12月28日まで)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "シュガーロード沿線を巡るデジタルスタンプラリー、抽選も",
-      "source_url": "https://kitaq.media/144640/"
-    },
-    {
       "title": "特別企画展「北九州ゆかりの映画資料館 ―特集・映画俳優 高倉健―」",
       "venue": "松永文庫(旧大連航路上屋内)",
       "area": "門司区",
@@ -677,19 +651,6 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "絵本作家・宮西達也の人気絵本のプラネタリウム作品",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html"
-    },
-    {
-      "title": "プラネタリウム「銀河鉄道の夜」",
-      "venue": "スペースLABO",
-      "area": "八幡東区",
-      "schedule_type": "dated",
-      "start_date": "2026-10-16",
-      "end_date": "2026-12-28",
-      "date_note": "10/16〜12/28 上映(公式で確認 12/24)",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "宮沢賢治原作のプラネタリウム作品",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261115/ward/yahatahigashi.html"
     },
     {
@@ -1018,19 +979,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
-      "title": "出光美術館名品展 出光佐三のこころ",
-      "venue": "大分県立美術館(OPAM)",
-      "area": "大分市",
-      "schedule_type": "dated",
-      "start_date": "2026-11-13",
-      "end_date": "2027-01-11",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "出光興産創業者の美術コレクション展",
-      "source_url": "https://artne.jp/event"
-    },
-    {
       "title": "小倉南イルミネーションinサニモ",
       "venue": "サニーサイドモール小倉",
       "area": "小倉南区",
@@ -1120,19 +1068,6 @@
       "family_friendly": true,
       "summary": "イルミネーション点灯式とクリスマスマーケット",
       "source_url": "https://kitaq.media/147592/"
-    },
-    {
-      "title": "ひまわり市場 歳末感謝祭",
-      "venue": "総合農事センター",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-26",
-      "end_date": "2026-12-28",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "地元野菜や正月商品、豊前海一粒かきの販売",
-      "source_url": "https://kitaq.media/148438/"
     },
     {
       "title": "おもちゃ病院",
@@ -1289,19 +1224,6 @@
       "family_friendly": true,
       "summary": "コンビニ兄弟コラボのフォトスポット＆スタンプラリー",
       "source_url": "https://kitaq.media/146263/"
-    },
-    {
-      "title": "コダマリ展 こだまりのものがたり",
-      "venue": "長島美術館",
-      "area": "鹿児島県",
-      "schedule_type": "dated",
-      "start_date": "2026-12-12",
-      "end_date": "2027-02-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "美術展",
-      "source_url": "https://artne.jp/event"
     },
     {
       "title": "ミニ洞窟探検と風穴巡り",
@@ -2045,6 +1967,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
     },
     {
+      "title": "新春イベント",
+      "venue": "小倉井筒屋 新館1階特設会場",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": null,
+      "summary": "新春恒例イベント(詳細未定)",
+      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
+    },
+    {
       "title": "両生類産卵祭り いきものたちの春じたく",
       "venue": "山田緑地",
       "area": "小倉北区",
@@ -2656,19 +2591,6 @@
       "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
     },
     {
-      "title": "干支の交代儀式ダイブ",
-      "venue": "市立しものせき水族館 海響館",
-      "area": "下関市",
-      "schedule_type": "dated",
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-28",
-      "date_note": "12:00〜(10分程度)",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "干支交代を祝うダイバーパフォーマンス",
-      "source_url": "https://www.kaikyokan.com/cms/eventlist_special/"
-    },
-    {
       "title": "コールマイン未来構想Ⅲ センセーション！「川俣正コールマイン田川」再考／再興",
       "venue": "田川市美術館",
       "area": "田川市",
@@ -2771,6 +2693,58 @@
       "family_friendly": true,
       "summary": "毎年10月開催の九州工業大学の学園祭",
       "source_url": "https://kyukoudaisai.jp/"
+    },
+    {
+      "title": "きたきゅうコロンブスの冬休み",
+      "venue": "小倉井筒屋 本館1階イベントステージ",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-23",
+      "end_date": "2026-12-29",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "ご当地キャラクターの冬休みステージ",
+      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
+    },
+    {
+      "title": "「活動10周年記念 にしむらゆうじのひみつ展」",
+      "venue": "福岡三越9階 三越ギャラリー",
+      "area": "福岡市",
+      "schedule_type": "dated",
+      "start_date": "2026-12-29",
+      "end_date": "2027-01-25",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "イラストレーター活動10周年記念展",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "出光美術館名品展 出光佐三のこころ",
+      "venue": "大分県立美術館(OPAM)",
+      "area": "大分市",
+      "schedule_type": "dated",
+      "start_date": "2026-11-13",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "出光興産創業者の美術コレクション展",
+      "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "コダマリ展 こだまりのものがたり",
+      "venue": "長島美術館",
+      "area": "鹿児島県",
+      "schedule_type": "dated",
+      "start_date": "2026-12-12",
+      "end_date": "2027-02-01",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "美術展",
+      "source_url": "https://artne.jp/event"
     }
   ]
 }
