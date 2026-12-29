@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "title": "北九州おでかけ情報まとめ",
   "count": 211,
   "events": [
@@ -940,19 +940,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/event.html"
     },
     {
-      "title": "干支の引継式",
-      "venue": "到津の森公園",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-29",
-      "end_date": "2026-12-29",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "干支の引継式",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/event.html"
-    },
-    {
       "title": "漫画スクール(お話の作り方・色の塗り方)",
       "venue": "漫画ミュージアム",
       "area": null,
@@ -1208,9 +1195,9 @@
       "end_date": "2027-01-04",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": false,
       "summary": "筑前琵琶奏者による演奏会",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/goout.html"
+      "source_url": "https://kitaq.media/148700/"
     },
     {
       "title": "『コンビニ兄弟 テンダネス門司港こがね村店』の生まれた街 門司港",
@@ -1640,19 +1627,6 @@
       "family_friendly": false,
       "summary": "姿勢改善エクササイズの体験講座(55歳以上対象)",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/study.html"
-    },
-    {
-      "title": "矢筈山 新春初日の出 登山とぜんざい会",
-      "venue": "矢筈山キャンプ場",
-      "area": "門司区",
-      "schedule_type": "dated",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "山頂で初日の出を見てぜんざい(限定150食)を楽しむ登山会",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/ward/moji.html"
     },
     {
       "title": "「世界平和パゴダ」で除夜の鐘を突こう",
@@ -2198,7 +2172,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "羊メモ帳プレゼントや記念撮影、正月遊び",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/event.html"
+      "source_url": "https://kitaq.media/148123/"
     },
     {
       "title": "到津の日(入園料無料)",
@@ -2695,19 +2669,6 @@
       "source_url": "https://kyukoudaisai.jp/"
     },
     {
-      "title": "きたきゅうコロンブスの冬休み",
-      "venue": "小倉井筒屋 本館1階イベントステージ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-23",
-      "end_date": "2026-12-29",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "ご当地キャラクターの冬休みステージ",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
-    },
-    {
       "title": "「活動10周年記念 にしむらゆうじのひみつ展」",
       "venue": "福岡三越9階 三越ギャラリー",
       "area": "福岡市",
@@ -2745,6 +2706,45 @@
       "family_friendly": false,
       "summary": "美術展",
       "source_url": "https://artne.jp/event"
+    },
+    {
+      "title": "矢筈山 新春初日の出 登山とぜんざい会",
+      "venue": "矢筈山キャンプ場",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-01",
+      "end_date": "2027-01-01",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "山頂で初日の出を見てぜんざい(限定150食)を楽しむ登山会",
+      "source_url": "https://kitaq.media/148324/"
+    },
+    {
+      "title": "第三回カラトピアマルシェ",
+      "venue": "カラトピア(旧サンリブ唐戸)",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2027-01-09",
+      "end_date": "2027-01-09",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "入場無料のハンドメイド・雑貨マルシェ",
+      "source_url": "https://shimonoseki.goguynet.jp/2026/12/28/karatopia-marche/"
+    },
+    {
+      "title": "工大祭",
+      "venue": "九州工業大学 戸畑キャンパス",
+      "area": "戸畑区",
+      "schedule_type": "recurring",
+      "start_date": null,
+      "end_date": null,
+      "date_note": "毎年10月開催(次回時期は未確定)",
+      "date_confidence": "unknown",
+      "family_friendly": true,
+      "summary": "毎年10月開催の学園祭(模擬店・ステージ企画)",
+      "source_url": "https://kyukoudaisai.jp/"
     }
   ]
 }
