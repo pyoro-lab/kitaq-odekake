@@ -1,8 +1,21 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "title": "北九州おでかけ情報まとめ",
   "count": 211,
   "events": [
+    {
+      "title": "新春かるた大会",
+      "venue": "関門海峡ミュージアム",
+      "area": "門司区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "門司かるたで遊ぶ新春大会",
+      "source_url": "https://kitaq.media/148662/"
+    },
     {
       "title": "折尾イルミネーション(WEST LIGHT STORY)",
       "venue": "折尾エリア",
@@ -890,7 +903,7 @@
     {
       "title": "平尾台「初日の出」会",
       "venue": "ソラランド平尾台",
-      "area": null,
+      "area": "小倉南区",
       "schedule_type": "dated",
       "start_date": "2027-01-01",
       "end_date": "2027-01-01",
@@ -898,7 +911,7 @@
       "date_confidence": "exact",
       "family_friendly": true,
       "summary": "平尾台「初日の出」会",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
+      "source_url": "https://kitaq.media/147682/"
     },
     {
       "title": "家族でまごじ凧作り教室",
@@ -2474,19 +2487,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/ward/tobata.html"
     },
     {
-      "title": "おいしいDAYS",
-      "venue": "サンリブシティ小倉",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-27",
-      "end_date": "2026-12-30",
-      "date_note": "午前10時〜午後5時",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "グルメ・雑貨が集まるマルシェ、年末の手土産探しに",
-      "source_url": "https://kitaq.media/148531/"
-    },
-    {
       "title": "ホラー迷路",
       "venue": "イオン若松ショッピングセンター 専門店2階くまざわ書店前",
       "area": "若松区",
@@ -2589,19 +2589,6 @@
       "family_friendly": true,
       "summary": "工場見学や制服試着などJR小倉工場の5周年記念ツアー",
       "source_url": "https://kitaq.media/148384/"
-    },
-    {
-      "title": "北九州市中央卸売市場・地方卸売市場 年末販売",
-      "venue": "北九州市中央卸売市場",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-28",
-      "end_date": "2026-12-30",
-      "date_note": "12月30日にまぐろ解体ショーあり",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "市場の年末一般開放、まぐろ解体ショーも",
-      "source_url": "https://kitaq.media/148464/"
     },
     {
       "title": "マイナビ 就活直前フェア 北九州会場",
@@ -2745,6 +2732,19 @@
       "family_friendly": true,
       "summary": "毎年10月開催の学園祭(模擬店・ステージ企画)",
       "source_url": "https://kyukoudaisai.jp/"
+    },
+    {
+      "title": "鳥貴族 小倉京町店 オープン",
+      "venue": "鳥貴族 小倉京町店",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2026-12-17",
+      "end_date": "2027-01-16",
+      "date_note": "12月17日オープン",
+      "date_confidence": "estimated",
+      "family_friendly": true,
+      "summary": "焼鳥チェーンの新規オープン店",
+      "source_url": "https://kitaq.media/148331/"
     }
   ]
 }
