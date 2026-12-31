@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "title": "北九州おでかけ情報まとめ",
-  "count": 211,
+  "count": 212,
   "events": [
     {
       "title": "新春かるた大会",
@@ -849,19 +849,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
-      "title": "チャチャタウン小倉 Rody装飾イベント",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-01",
-      "end_date": "2026-12-31",
-      "date_note": "12月限定",
-      "date_confidence": "estimated",
-      "family_friendly": true,
-      "summary": "館内装飾とグッズプレゼント企画",
-      "source_url": "https://kitaq.media/146049/"
-    },
-    {
       "title": "関門海峡建築祭",
       "venue": "唐戸・門司港エリア(門司港駅舎ほか9施設)",
       "area": "門司区",
@@ -1172,19 +1159,6 @@
       "family_friendly": true,
       "summary": "牡鹿鍾乳洞で生き物を観察",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
-    },
-    {
-      "title": "チャチャオールスターズ",
-      "venue": "チャチャタウン小倉",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-31",
-      "end_date": "2026-12-31",
-      "date_note": "14:00/15:00/16:00の3回開催",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "大晦日の館内特別ステージ",
-      "source_url": "https://www.chachatown.com/eventinfo/"
     },
     {
       "title": "特別展「豊臣秀吉と毛利氏」",
@@ -1962,7 +1936,7 @@
       "end_date": "2027-01-03",
       "date_note": null,
       "date_confidence": "exact",
-      "family_friendly": null,
+      "family_friendly": true,
       "summary": "新春恒例イベント(詳細未定)",
       "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
@@ -2745,6 +2719,45 @@
       "family_friendly": true,
       "summary": "焼鳥チェーンの新規オープン店",
       "source_url": "https://kitaq.media/148331/"
+    },
+    {
+      "title": "こども縁日広場",
+      "venue": "ゆめシティ 1階みどりの広場",
+      "area": "下関市",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-04",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "射的やヨーヨーつりが楽しめる縁日",
+      "source_url": "https://shimonoseki.goguynet.jp/2026/12/30/yumecity-kodomo-ennichi/"
+    },
+    {
+      "title": "新春！開運謎解きラリー",
+      "venue": "響灘緑地／グリーンパーク",
+      "area": "若松区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-02",
+      "end_date": "2027-01-03",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "園内の謎を解いて抽選会に参加する新春企画",
+      "source_url": "https://kitaq.media/148125/"
+    },
+    {
+      "title": "福岡県建設産業合同企業説明会",
+      "venue": "AIM3F",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-07",
+      "end_date": "2027-01-07",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": false,
+      "summary": "建設業界の合同企業説明会",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
     }
   ]
 }
