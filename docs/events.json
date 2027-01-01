@@ -1,7 +1,7 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "title": "北九州おでかけ情報まとめ",
-  "count": 212,
+  "count": 207,
   "events": [
     {
       "title": "新春かるた大会",
@@ -849,6 +849,19 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/270101/infostation/goout.html"
     },
     {
+      "title": "リエール多肉フェスティバル",
+      "venue": "西日本総合展示場",
+      "area": "小倉北区",
+      "schedule_type": "dated",
+      "start_date": "2027-01-11",
+      "end_date": "2027-01-11",
+      "date_note": null,
+      "date_confidence": "exact",
+      "family_friendly": true,
+      "summary": "多肉植物の販売・寄せ植え教室",
+      "source_url": "https://hello-kitakyushu.or.jp/event/"
+    },
+    {
       "title": "関門海峡建築祭",
       "venue": "唐戸・門司港エリア(門司港駅舎ほか9施設)",
       "area": "門司区",
@@ -886,19 +899,6 @@
       "family_friendly": true,
       "summary": "若松北海岸周遊レンタサイクル",
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261201/infostation/goout.html"
-    },
-    {
-      "title": "平尾台「初日の出」会",
-      "venue": "ソラランド平尾台",
-      "area": "小倉南区",
-      "schedule_type": "dated",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "平尾台「初日の出」会",
-      "source_url": "https://kitaq.media/147682/"
     },
     {
       "title": "家族でまごじ凧作り教室",
@@ -1016,19 +1016,6 @@
       "family_friendly": false,
       "summary": "展覧会",
       "source_url": "https://artne.jp/event"
-    },
-    {
-      "title": "ARTIQUE CAFE＆GALLERY オープン",
-      "venue": "小倉井筒屋 本館6階",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-02",
-      "end_date": "2027-01-01",
-      "date_note": "12月2日オープン",
-      "date_confidence": "estimated",
-      "family_friendly": false,
-      "summary": "カフェ＆ギャラリーの新規オープン",
-      "source_url": "https://www.izutsuya.co.jp/storelist/kokura/archives/category/008/"
     },
     {
       "title": "バックヤードで“マニアックガイドツアー”",
@@ -1616,19 +1603,6 @@
       "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/infostation/study.html"
     },
     {
-      "title": "「世界平和パゴダ」で除夜の鐘を突こう",
-      "venue": "世界平和パゴダ",
-      "area": "門司区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "date_note": "12月31日23時45分〜1月1日0時30分",
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "僧侶と参加者が交代で除夜の鐘を108回突く催し",
-      "source_url": "https://www.city.kitakyushu.lg.jp/page/dayori/261215/ward/moji.html"
-    },
-    {
       "title": "小倉イルミネーション",
       "venue": "鷗外橋、紫川河畔ほか",
       "area": "小倉北区",
@@ -2068,7 +2042,7 @@
       "date_confidence": "estimated",
       "family_friendly": true,
       "summary": "空港に新キャラの記念フォトスポット",
-      "source_url": "https://kitaq.media/147866/"
+      "source_url": "https://kitaq.media/148621/"
     },
     {
       "title": "0歳からの・はじめてのオーケストラ ニューイヤースペシャルコンサート",
@@ -2212,19 +2186,6 @@
       "family_friendly": true,
       "summary": "JAXA研究模型やプラネタリウムで遊ぶ冬休み宇宙体験",
       "source_url": "https://shimonoseki.goguynet.jp/2026/12/22/boatrace-spepa/"
-    },
-    {
-      "title": "THE RAMPAGE COUNTDOWN LIVE 2026→2027",
-      "venue": "北九州メッセ",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2026-12-31",
-      "end_date": "2027-01-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": false,
-      "summary": "年越しカウントダウンライブ",
-      "source_url": "https://hello-kitakyushu.or.jp/event/"
     },
     {
       "title": "令和9年 北九州市消防出初式",
@@ -2487,19 +2448,6 @@
       "source_url": "https://riverwalk.co.jp/event/"
     },
     {
-      "title": "新春ステージ！神洲太鼓",
-      "venue": "リバーウォーク北九州",
-      "area": "小倉北区",
-      "schedule_type": "dated",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "和太鼓の新春ステージパフォーマンス",
-      "source_url": "https://riverwalk.co.jp/event/"
-    },
-    {
       "title": "恐竜エサやり体験＆よしもとお笑いライブ",
       "venue": "リバーウォーク北九州",
       "area": "小倉北区",
@@ -2667,19 +2615,6 @@
       "family_friendly": false,
       "summary": "美術展",
       "source_url": "https://artne.jp/event"
-    },
-    {
-      "title": "矢筈山 新春初日の出 登山とぜんざい会",
-      "venue": "矢筈山キャンプ場",
-      "area": "門司区",
-      "schedule_type": "dated",
-      "start_date": "2027-01-01",
-      "end_date": "2027-01-01",
-      "date_note": null,
-      "date_confidence": "exact",
-      "family_friendly": true,
-      "summary": "山頂で初日の出を見てぜんざい(限定150食)を楽しむ登山会",
-      "source_url": "https://kitaq.media/148324/"
     },
     {
       "title": "第三回カラトピアマルシェ",
